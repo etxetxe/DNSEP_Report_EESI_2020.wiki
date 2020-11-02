@@ -9,10 +9,10 @@
 * [Chocolatey](https://chocolatey.org)
 * [Mingw-w64-GCC](http://mingw-w64.org/doku.php#mingw-w64)
 * [Git](https://git-scm.com)
+* [Atom](https://atom.io)
 * [Ruby-lang](https://rubyinstaller.org)
 * [RubyGems](https://rubygems.org)
 * [Jekyll](https://jekyllrb.com)
-* [Atom](https://atom.io)
 
 ---
 
