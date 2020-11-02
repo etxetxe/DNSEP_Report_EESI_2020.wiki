@@ -58,3 +58,10 @@ Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la li
 
 ### II. _IDE_ et dépendances
 
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_MinGW64.png)
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git_install.png)
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git.png)
