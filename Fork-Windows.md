@@ -2,6 +2,8 @@
 
 ## Méthode pour Windows
 
+
+
 ---
 
 ## Requis :
@@ -16,25 +18,43 @@
 
 ---
 
-### I. Installation de _Chocolatey_
+### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#i-chocolatey-1)
+#### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#a-installation-de-chocolatey-1)
+#### b. [Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#b-installation-de-chocolatey-1)
+### I. _IDE_ et dépendances
 
-1. First, ensure you are using an _[administrative shell](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)_ - you can also install as a non-admin, check out [Non-Administrative Installation](https://chocolatey.org/docs/installation#non-administrative-install).
+***
 
-2. Install with powershell.exe
 
->**NOTE:** Please inspect https://chocolatey.org/install.ps1 prior to running any of these scripts to ensure safety. We already know it's safe, but you should verify the security and contents of _**any**_ script from the internet you are not familiar with. All of these scripts download a remote PowerShell script and execute it on your machine. We take security very seriously. [Learn more about our security protocols](https://chocolatey.org/security).
+### I. _Chocolatey_
 
-With PowerShell, you must ensure **Get-ExecutionPolicy** is not Restricted. We suggest using `Bypass` to bypass the policy to get things installed or `AllSigned` for quite a bit more security.
+![image](https://chocolatey.org/content/images/icon_slogan.png)
 
-* Run `Get-ExecutionPolicy`. If it returns `Restricted`, then run `Set-ExecutionPolicy AllSigned` or `Set-ExecutionPolicy Bypass -Scope Process`.
+#### a. Installation de _Chocolatey_
 
-3. Now run the following command:
+1. Tout d'abord, assurez-vous que vous utilisez un _[administrative shell](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)_ - vous pouvez également installer en tant que non-administrateur, consultez [Non-Administrative Installation](https://chocolatey.org/docs/installation#non-administrative-install).
+
+2. Installer avec powershell.exe
+
+>**REMARQUE:** veuillez inspecter https://chocolatey.org/install.ps1 avant d'exécuter l'un de ces scripts pour garantir la sécurité. Nous savons déjà que c'est sûr, mais vous devez vérifier la sécurité et le contenu de _**tout**_ script d'Internet avec lequel vous n'êtes pas familier. Tous ces scripts téléchargent un script PowerShell distant et l'exécutent sur votre ordinateur. Nous prenons la sécurité très au sérieux.  [Learn more about our security protocols](https://chocolatey.org/security).
+
+Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas restreint. Nous vous suggérons d'utiliser `Bypass` pour contourner la politique pour installer les choses ou `AllSigned` pour un peu plus de sécurité.
+
+* Exécutez `Get-ExecutionPolicy`. s'il retourne `Restricted`, exécutez `Set-ExecutionPolicy AllSigned` ou `Set-ExecutionPolicy Bypass -Scope Process`.
+
+3. Exécutez maintenant la commande suivante:
 
 * `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
 
-4. Wait a few seconds for the command to complete.
+4. Attendez quelques secondes que la commande se termine.
 
-5. If you don't see any errors, you are ready to use Chocolatey! Type `choco` or `choco -?` now, or see [Getting Started](https://chocolatey.org/docs/getting-started) for usage instructions.
+5. Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Chocolatey! Tapez `choco` ou `choco -?` maintenant, ou consultez [Getting Started](https://chocolatey.org/docs/getting-started) pour les instructions d'utilisation.
 
+#### b. Installation de _Chocolatey GUI_
 
+![image](https://chocolatey.github.io/ChocolateyGUI/assets/img/Screenshots/feature_default_tile_view_local_enabled.png)
+
+Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la ligne de commande ou de PowerShell:
+
+* `choco install chocolateygui`
 
