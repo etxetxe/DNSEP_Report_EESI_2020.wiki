@@ -18,7 +18,7 @@
 
 ---
 
-### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#i-chocolatey-1)
+### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#i-chocolatey-1)
 #### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#a-installation-de-chocolatey-1)
 #### b. [Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#b-installation-de-chocolatey-1)
 ### I. _IDE_ et dépendances
