@@ -50,7 +50,7 @@ Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas r
 
 #### b. Installation de _Chocolatey GUI_
 
-![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/atom_mainscreen.png)
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_mainscreen.png)
 
 Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la ligne de commande ou de PowerShell:
 
