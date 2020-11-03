@@ -157,3 +157,15 @@ Avant toute chose, il convient de rappeler que, malgré leurs affinités et la m
 
 * [_**Git**_](https://git-scm.com/) est un logiciel libre, open-source, en local et décentralisé de _versioning_ c'est à dire que tout le monde héberge sa propre instance de fichiers ou de programme source, il est ainsi possible de travailler sur une version propre d'une instance et d'en partager les sources sans impacter les versions des autres développeu.r.e.s
 * [_**GitHub**_](https://github.com/) est un ensemble de services comprenant un système de dépôt au sein d'une base de donnée référencé, un gestionnaire et éditeur de fichier sous forme d'application web et bien d'autres, basé sur Git mais sous forme d'un système centralisé ou les développeurs travaillent et uploadent leurs instances modifiées sur le même dépôt.
+
+Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX_ sur _Windows_, par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
+
+On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
+
+1. Exécutez la commande `cd Documents && mkdir Fork_Bifurcation && cd Fork_Bifurcation && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && git commit -m "Start" && git status && bundle exec jekyll serve`
+
+2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
+
+3. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
+
+Vous êtes maintenant prêt à développer sur votre nouveau projet ! Exécutez `atom .` pour débuter sur l'éditeur de code _**Atom**_.
