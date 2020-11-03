@@ -30,6 +30,8 @@
 
 #### [c. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#c-environnement-de-travail-1)
 
+##### [Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#atom-1)
+
 ***
 
 ### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
@@ -92,6 +94,8 @@ Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherch
 
 ***
 
+##### [Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#atom)
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
 
 
@@ -109,7 +113,7 @@ Pour installer la bibliothèque _**MinGW-W64**_, exécutez la commande suivante 
 
 * `choco install mingw`
 
-Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement installée en exécutant `gcc -v` ou `g++ -v` avec l'_**Invité de Commande**_, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
+Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement installée en exécutant `gcc -v` ou `g++ -v` avec l'_**Invité de Commande**_, ou consultez [Documentation](http://mingw-w64.org/doku.php/documentation) pour les instructions d'utilisation.
 
 ***
 
