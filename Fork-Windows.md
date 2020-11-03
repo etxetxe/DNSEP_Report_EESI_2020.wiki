@@ -2,7 +2,7 @@
 
 ## Méthode pour Windows
 
----
+***
 
 ## Requis :
 * [Windows Powershell](https://docs.microsoft.com/fr-fr/powershell)
@@ -14,7 +14,7 @@
 * [RubyGems](https://rubygems.org)
 * [Jekyll](https://jekyllrb.com)
 
----
+***
 
 ### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#i-chocolatey-1)
 
@@ -28,10 +28,13 @@
 
 ***
 
+![image](https://19yw4b240vb03ws8qm25h366-wpengine.netdna-ssl.com/wp-content/uploads/This-is-a-Unix-system-I-know-this.png)
 
 ### I. _Chocolatey_
 
 ![image](https://chocolatey.org/content/images/icon_slogan.png)
+
+***
 
 #### a. Installation de _Chocolatey_
 
@@ -53,6 +56,8 @@ Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas r
 
 5. Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Chocolatey! Tapez `choco` ou `choco -?` maintenant, ou consultez [Getting Started](https://chocolatey.org/docs/getting-started) pour les instructions d'utilisation.
 
+***
+
 #### b. Installation de _Chocolatey GUI_
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_mainscreen.png)
@@ -61,16 +66,43 @@ Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la li
 
 * `choco install chocolateygui`
 
+***
+
 ### II. _IDE_ et dépendances
+
+***
 
 #### c. Environnement de travail
 
 Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
 
+Selon votre profil, vous pouvez également faire ces opérations via _**PowerShell**_, les instructions suivantes vous étant données pour les deux situations
+
+Ouvrez le gestionnaire graphique _**Chocolatey GUI**_ puis cliquez sur `chocolatey` afin de consulter la base de donnée des dépôts via la barre de recherche en haut à gauche.
+
+Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherche puis cliquez sur celui correspondant et cliquez sur le bouton `installer`.
+
+***
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
+
+
+Pour installer Atom, exécutez la commande suivante à partir de la ligne de commande ou de PowerShell:
+
+* `choco install atom`
+
+Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` ou `atom -v` avec l'invité de commande, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
+
+***
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_MinGW64.png)
 
+***
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git_install.png)
 
+***
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git.png)
+
+***
