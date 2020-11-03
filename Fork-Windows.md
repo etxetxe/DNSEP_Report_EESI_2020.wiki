@@ -23,9 +23,9 @@
 #### [b. Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#b-installation-de-chocolatey-gui-1)
 ### [II. _IDE_ et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#ii-ide-et-d%C3%A9pendances-1)
 #### [c. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#c-environnement-de-travail-1)
-##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#atom-1)
-##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#mingw-w64-1)
-##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#git-1)
+##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#installation-de-atom-1)
+##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-mingw-w64-1)
+##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-git-1)
 #### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-ruby-1)
 
 ***
@@ -130,4 +130,18 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Git! Tapez `git ver
 
 #### [d. Dépendances JamStatic]()
 
-***
+Bien que Windows ne soit pas une plate-forme officiellement prise en charge, il peut être utilisé pour exécuter _**Jekyll**_ avec les réglages appropriés.
+
+Le moyen le plus simple d'installer _**Ruby**_ et _**Jekyll**_ consiste à utiliser [RubyInstaller](https://rubyinstaller.org/downloads/) pour Windows.
+
+_**RubyInstaller**_ est un programme d'installation autonome basé sur Windows qui comprend le langage Ruby, un environnement d'exécution, une documentation importante, etc.
+
+1. Téléchargez et installez une version de _**Ruby+Devkit**_ à partir de [RubyInstaller Downloads](https://rubyinstaller.org/downloads/). Utilisez les options par défaut pour l'installation.
+
+2. Exécutez `ridk install` durant la dernière étape de l'assistant d'installation. Ceci est nécessaire pour installer des gemmes avec des extensions natives. Vous pouvez trouver des informations supplémentaires à ce sujet dans la [RubyInstaller Documentation](https://github.com/oneclick/rubyinstaller2#using-the-installer-on-a-target-system)
+
+3. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement `PATH` deviennent effectives. Installez Jekyll et Bundler en utilisant `gem install jekyll bundler`
+
+4. Vérifiez si Jekyll a été correctement installé: `jekyll -v`
+
+Voilà, vous êtes prêt à utiliser Jekyll!
