@@ -32,19 +32,19 @@
 
 ***
 
-### Avant toutes choses ...
+### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://19yw4b240vb03ws8qm25h366-wpengine.netdna-ssl.com/wp-content/uploads/This-is-a-Unix-system-I-know-this.png)
 
 ***
 
-### I. _Chocolatey_
+### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://chocolatey.org/content/images/icon_slogan.png)
 
 ***
 
-#### a. Installation de _Chocolatey_
+#### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 1. Tout d'abord, assurez-vous que vous utilisez un _[administrative shell](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)_ - vous pouvez également installer en tant que non-administrateur, consultez [Non-Administrative Installation](https://chocolatey.org/docs/installation#non-administrative-install).
 
@@ -66,7 +66,7 @@ Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas r
 
 ***
 
-#### b. Installation de _Chocolatey GUI_
+#### [b. Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_mainscreen.png)
 
@@ -76,11 +76,11 @@ Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la li
 
 ***
 
-### II. _IDE_ et dépendances
+### [II. _IDE_ et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ***
 
-#### c. Environnement de travail
+#### [c. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
 
