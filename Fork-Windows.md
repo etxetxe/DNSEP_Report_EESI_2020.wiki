@@ -95,7 +95,7 @@ Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherch
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
 
 
-Pour installer Atom, exécutez la commande suivante à partir de la ligne de commande ou de PowerShell:
+Pour installer _**Atom**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
 
 * `choco install atom`
 
@@ -104,6 +104,12 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` 
 ***
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_MinGW64.png)
+
+Pour installer la bibliothèque _**MinGW-W64**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou _**PowerShell**_:
+
+* `choco install atom`
+
+Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` ou `atom -v` avec l'invité de commande, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
 
 ***
 
