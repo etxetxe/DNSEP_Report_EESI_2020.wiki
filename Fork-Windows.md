@@ -27,7 +27,7 @@
 ##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-mingw-w64-1)
 ##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-git-1)
 #### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#d-d%C3%A9pendances-jamstatic-1)
-### [Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#clonage-du-d%C3%A9p%C3%B4t-de-projet-1)
+### [III. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#iii-clonage-du-d%C3%A9p%C3%B4t-de-projet-1)
 
 ***
 
@@ -149,6 +149,6 @@ Voilà, vous êtes prêt à utiliser Jekyll!
 
 ***
 
-### [Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+### [III. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://miro.medium.com/max/882/1*n5MnDrinAXeY2NpCX9H8cw.jpeg)
