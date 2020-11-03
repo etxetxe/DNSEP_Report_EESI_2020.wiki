@@ -16,6 +16,10 @@
 
 ***
 
+## Sommaire :
+
+### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#avant-toutes-choses--1)
+
 ### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#i-chocolatey-1)
 
 #### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#a-installation-de-chocolatey-1)
@@ -28,7 +32,11 @@
 
 ***
 
+### Avant toutes choses ...
+
 ![image](https://19yw4b240vb03ws8qm25h366-wpengine.netdna-ssl.com/wp-content/uploads/This-is-a-Unix-system-I-know-this.png)
+
+***
 
 ### I. _Chocolatey_
 
