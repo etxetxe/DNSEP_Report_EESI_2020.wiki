@@ -17,20 +17,16 @@
 ***
 
 ## Sommaire :
-
 ### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#avant-toutes-choses--1)
-
 ### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#i-chocolatey-1)
-
 #### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#a-installation-de-chocolatey-1)
-
 #### [b. Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#b-installation-de-chocolatey-gui-1)
-
 ### [II. _IDE_ et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#ii-ide-et-d%C3%A9pendances-1)
-
 #### [c. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#c-environnement-de-travail-1)
-
-##### [Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#atom-1)
+##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#atom-1)
+##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#mingw-w64-1)
+##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#git-1)
+#### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-ruby-1)
 
 ***
 
@@ -94,18 +90,19 @@ Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherch
 
 ***
 
-##### [Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
-
 
 Pour installer _**Atom**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
 
 * `choco install atom`
 
-Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` ou `atom -v` avec l'invité de commande, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
+Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` ou `atom -v` avec l'_**Invité de Commande**_, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
 
 ***
+
+##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_MinGW64.png)
 
@@ -117,10 +114,20 @@ Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement 
 
 ***
 
+##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git_install.png)
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git.png)
+
+Pour installer _**Git**_, exécutez les commande suivantes à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
+
+* `choco install git`
+* `choco install git.install`
+
+Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Git! Tapez `git version` avec l'_**Invité de Commande**_, ou consultez [Documentation](https://git-scm.com/doc) pour les instructions d'utilisation.
 
 ***
 
-![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git.png)
+#### [d. Dépendances JamStatic]()
 
 ***
