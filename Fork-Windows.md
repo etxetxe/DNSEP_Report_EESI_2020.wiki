@@ -162,7 +162,7 @@ Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX
 
 On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
 
-1. Exécutez la commande `cd Documents && mkdir Fork_Bifurcation && cd Fork_Bifurcation && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020-master && git commit -m "Start" && git status && bundle exec jekyll serve`
+1. Exécutez la commande `cd Documents && mkdir Fork_Bifurcation && cd Fork_Bifurcation && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status && bundle exec jekyll serve`
 
 2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
 
