@@ -107,9 +107,9 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` 
 
 Pour installer la bibliothèque _**MinGW-W64**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou _**PowerShell**_:
 
-* `choco install atom`
+* `choco install mingw`
 
-Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` ou `atom -v` avec l'invité de commande, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
+Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement installée en exécutant `gcc -v` ou `g++ -v` avec l'_**Invité de Commande**_, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
 
 ***
 
