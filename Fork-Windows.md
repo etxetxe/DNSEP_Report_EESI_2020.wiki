@@ -94,7 +94,7 @@ Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherch
 
 ***
 
-##### [Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#atom)
+##### [Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
 
