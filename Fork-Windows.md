@@ -26,7 +26,7 @@
 ##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#installation-de-atom-1)
 ##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-mingw-w64-1)
 ##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-git-1)
-#### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-ruby-1)
+#### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#d-d%C3%A9pendances-jamstatic-1)
 
 ***
 
@@ -128,7 +128,7 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Git! Tapez `git ver
 
 ***
 
-#### [d. Dépendances JamStatic]()
+#### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 Bien que Windows ne soit pas une plate-forme officiellement prise en charge, il peut être utilisé pour exécuter _**Jekyll**_ avec les réglages appropriés.
 
