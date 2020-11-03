@@ -23,7 +23,7 @@
 #### [b. Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#b-installation-de-chocolatey-gui-1)
 ### [II. _IDE_ et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#ii-ide-et-d%C3%A9pendances-1)
 #### [c. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#c-environnement-de-travail-1)
-##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows/_edit#installation-de-atom-1)
+##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-atom-1)
 ##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-mingw-w64-1)
 ##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#installation-de-git-1)
 #### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#d-d%C3%A9pendances-jamstatic-1)
