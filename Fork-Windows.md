@@ -33,7 +33,28 @@
 
 ### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
+>Imaginez que vous soyez la proie de vils raptors et autres sauriens des Temps Perdus, enfermé dans un parc zoologique avec des failles de sécurité importante (la faute à un.e administrateur.ice négligeant.e) et que vous étiez face au poste de contrôle du système de gestion du lieu, seul personne capable de remettre les compteurs en place afin de pouvoir sauver vos amis et votre famille d'une mort certaine, que serait votre première réaction face à la situation ?
+
+***
+
 ![image](https://19yw4b240vb03ws8qm25h366-wpengine.netdna-ssl.com/wp-content/uploads/This-is-a-Unix-system-I-know-this.png)
+
+***
+
+>To summarize, along with a database, navigable space is another key form of
+new media. It is already an accepted way for interacting with any type of data; an
+interface of computer games and motion simulators and, potentially, of any computer
+in general. Why does computer culture spatialize all representations and
+experiences (the library is replaced by cyberspace; narrative is equated with
+traveling through space; all kinds of data are rendered in three dimensions through
+computer visualization)? Shall we try to oppose this spatialization (i.e., what about
+time in new media?) And, finally, what are the aesthetics of navigation through
+virtual space?
+
+[Lev Manovich - Navigable Space](http://manovich.net/index.php/projects/navigable-space)
+
+
+![image](https://i.redd.it/o4xa2rv9ifu41.jpg)
 
 ***
 
@@ -162,7 +183,7 @@ Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX
 
 On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
 
-1. Exécutez la commande `cd Documents && mkdir Fork_Bifurcation && cd Fork_Bifurcation && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status && bundle exec jekyll serve`
+1. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status` puis `bundle exec jekyll serve`
 
 2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
 
