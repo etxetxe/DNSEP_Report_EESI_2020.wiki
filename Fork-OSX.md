@@ -17,20 +17,20 @@
 
 ## Sommaire : 
 
-### Avant toutes choses ...
-### I. Homebrew
-### II. IDE et dépendances
-#### a. Environnement de travail
-#### b. Dépendances JamStatic
-### Clonage du dépôt de projet
+### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#avant-toutes-choses-)
+### [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#i-homebrew-1)
+### [II. IDE et dépendances]()
+#### [a. Environnement de travail]()
+#### [b. Dépendances JamStatic]()
+### [Clonage du dépôt de projet]()
 
 ***
 
-## Avant toutes choses
+## [Avant toutes choses](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 ***
 
-## I. Homebrew
+## [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 ![image](https://brew.sh/assets/img/homebrew-social-card.png)
 
