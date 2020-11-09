@@ -32,6 +32,8 @@
 
 ## I. Homebrew
 
+![image](https://brew.sh/assets/img/homebrew-social-card.png)
+
 Pour installer le gestionnaire de paquet _**Brew**_, ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme correspondant, un invité de commande devrait s'ouvrir ...
 
 Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
