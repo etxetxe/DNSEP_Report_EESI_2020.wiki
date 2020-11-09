@@ -5,11 +5,33 @@
 ---
 
 ## Requis :
-* [Windows Powershell](https://docs.microsoft.com/fr-fr/powershell)
-* [Chocolatey](https://chocolatey.org)
-* [Mingw-w64-GCC](http://mingw-w64.org/doku.php#mingw-w64)
+* [Terminal pour Mac](https://support.apple.com/fr-fr/guide/terminal/welcome/mac)
+* [Homebrew](https://brew.sh/index_fr)
 * [Git](https://git-scm.com)
 * [Ruby-lang](https://rubyinstaller.org)
 * [RubyGems](https://rubygems.org)
 * [Jekyll](https://jekyllrb.com)
 * [Atom](https://atom.io)
+
+***
+
+## Sommaire : 
+
+### Avant toutes choses ...
+### I. Homebrew
+### II. IDE et dépendances
+#### a. Environnement de travail
+#### b. Dépendances JamStatic
+### Clonage du dépôt de projet
+
+***
+
+## Avant toutes choses
+
+***
+
+## I. Homebrew
+
+Pour installer le gestionnaire de paquet _**Brew**_, ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme correspondant, un invité de commande devrait s'ouvrir ...
+
+Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
