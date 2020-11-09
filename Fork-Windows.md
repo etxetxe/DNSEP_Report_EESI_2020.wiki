@@ -41,6 +41,10 @@
 
 ***
 
+>Bref, c'est important de tâter de la ligne de commande, ce truc affreux avec du texte blanc sur un fond noir ... C'est ce que nous allons utiliser pour cloner ce projet, vous allez voir que ça va nous faciliter la vie par la suite. 
+
+***
+
 ### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://chocolatey.org/content/images/icon_slogan.png)
