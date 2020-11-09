@@ -30,6 +30,14 @@
 
 ***
 
+>Imaginez que vous soyez la proie de vils raptors et autres sauriens des Temps Perdus, enfermé dans un parc zoologique avec des failles de sécurité importante (la faute à un.e administrateur.ice négligeant.e) et que vous étiez face au poste de contrôle du système de gestion du lieu, seul personne capable de remettre les compteurs en place afin de pouvoir sauver vos amis et votre famille d'une mort certaine, que serait votre première réaction face à la situation ?
+
+***
+
+![image](https://19yw4b240vb03ws8qm25h366-wpengine.netdna-ssl.com/wp-content/uploads/This-is-a-Unix-system-I-know-this.png)
+
+***
+
 ## [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 ![image](https://brew.sh/assets/img/homebrew-social-card.png)
@@ -50,11 +58,11 @@ Toute les commandes UNIX sont disponibles dès le départ, pour plus d'informati
 
 ***
 
-### [II. IDE et dépendances]()
+### [II. IDE et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 ***
 
-#### [a. Environnement de travail]()
+#### [a. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
 
@@ -90,7 +98,7 @@ Voilà, vous êtes prêt à utiliser Jekyll!
 
 ***
 
-### [III. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+### [III. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 ![image](https://miro.medium.com/max/882/1*n5MnDrinAXeY2NpCX9H8cw.jpeg)
 
