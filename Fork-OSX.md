@@ -72,7 +72,7 @@ Pour installer Atom, exécutez la commande suivante à partir du _**Terminal pou
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou `atom -v` avec le _**Terminal pour Mac**_, ou consultez Flight-Manual pour les instructions d'utilisation.
 
-#### [b. Dépendances JamStatic]((https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
+#### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 Par défaut, le langage Ruby est installé sur les systèmes OSX, cependant il est nécessaire de faire une mise à jour afin de pouvoir installer les modules (appelés _**Gems**_) les plus récents via le gestionnaire de _**Ruby**_.
 
