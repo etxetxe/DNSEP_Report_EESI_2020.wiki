@@ -5,8 +5,7 @@
 ---
 
 ## Requis :
-* [Terminal pour Mac](https://support.apple.com/fr-fr/guide/terminal/welcome/mac)
-* [Homebrew](https://brew.sh/index_fr)
+* _**Terminal**_ (celui que vous préférez)
 * [Git](https://git-scm.com)
 * [Ruby-lang](https://rubyinstaller.org)
 * [RubyGems](https://rubygems.org)
@@ -17,12 +16,13 @@
 
 ## Sommaire : 
 
-### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#avant-toutes-choses-)
-### [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#i-homebrew-1)
-### [II. IDE et dépendances]()
+### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#avant-toutes-choses-)
+### [I. IDE et dépendances]()
 #### [a. Environnement de travail]()
+##### [Installation de Git]()
+##### [Installation de Atom]()
 #### [b. Dépendances JamStatic]()
-### [Clonage du dépôt de projet]()
+### [II. Clonage du dépôt de projet]()
 
 ***
 
@@ -38,31 +38,15 @@
 
 ***
 
-## [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
+>Bref, c'est important de tâter de la ligne de commande, ce truc affreux avec du texte blanc sur un fond noir ... C'est ce que nous allons utiliser pour cloner ce projet, vous allez voir que ça va nous faciliter la vie par la suite. 
 
-![image](https://brew.sh/assets/img/homebrew-social-card.png)
-
-***
-
-Pour installer le gestionnaire de paquet _**Brew**_ : 
-
-1. Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme correspondant, un invité de commande devrait s'ouvrir ...
-
-Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
-
-2. Exécutez `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"` puis entrez le mot de passe d'administrateur de votre système (en général votre mot de passe de session) pour installer les paquets.
-
-3. Attendez quelques secondes que la commande se termine.
-
-4. Si vous ne voyez aucune erreur, vous êtes prêt à utiliser _**Homebrew**_! Tapez `brew -v` maintenant , ou consultez [Homebrew Documentation](https://docs.brew.sh) pour les instructions d'utilisation.
-
-***
-
-### [II. IDE et dépendances]()
+### [I. IDE et dépendances]()
 
 ***
 
 #### [a. Environnement de travail]()
+
+##### [Installation de Git]()
 
 Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
 
@@ -71,6 +55,8 @@ Pour installer Atom, exécutez la commande suivante à partir du _**Terminal pou
 * `brew cask install atom`
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou `atom -v` avec le _**Terminal pour Mac**_, ou consultez Flight-Manual pour les instructions d'utilisation.
+
+##### [Installation de Atom]()
 
 #### [b. Dépendances JamStatic]()
 
@@ -98,7 +84,7 @@ Voilà, vous êtes prêt à utiliser Jekyll!
 
 ***
 
-### [III. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+### [II. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ![image](https://miro.medium.com/max/882/1*n5MnDrinAXeY2NpCX9H8cw.jpeg)
 
@@ -107,7 +93,7 @@ Avant toute chose, il convient de rappeler que, malgré leurs affinités et la m
 * [_**Git**_](https://git-scm.com/) est un logiciel libre, open-source, en local et décentralisé de _versioning_ c'est à dire que tout le monde héberge sa propre instance de fichiers ou de programme source, il est ainsi possible de travailler sur une version propre d'une instance et d'en partager les sources sans impacter les versions des autres développeu.r.e.s
 * [_**GitHub**_](https://github.com/) est un ensemble de services comprenant un système de dépôt au sein d'une base de donnée référencé, un gestionnaire et éditeur de fichier sous forme d'application web et bien d'autres, basé sur Git mais sous forme d'un système centralisé ou les développeurs travaillent et uploadent leurs instances modifiées sur le même dépôt.
 
-Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX_ sur _Windows_, par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
+Exécutons _**Git Bash**_, par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
 
 On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
 
