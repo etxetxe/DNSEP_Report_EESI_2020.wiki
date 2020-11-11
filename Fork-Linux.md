@@ -115,6 +115,59 @@ RHEL et ses dérivés livrent généralement des versions plus anciennes de git.
 
 ##### [Installation de Atom]()
 
+Vous pouvez installer Atom sur Linux à l'aide du gestionnaire de packages de votre distribution en le configurant pour utiliser l'un de nos référentiels de packages officiels. Cela vous permettra également de mettre à jour Atom lorsque de nouvelles versions sont publiées.
+
+**Debian et Ubuntu (deb / apt)**
+
+Pour installer Atom sur Debian, Ubuntu ou des distributions associées, ajoutez notre
+référentiel de paquets officiel à votre système en exécutant les commandes suivantes:
+
+* `wget -qO - https://packagecloud.io/AtomEditor/atom/gpgkey | sudo apt-key add -` 
+* `sudo sh -c 'echo "deb [arch = amd64] https://packagecloud.io/AtomEditor/atom/any/ any main"> /etc/apt/sources.list.d/atom. list '`
+* `sudo apt-get update`
+
+Vous pouvez maintenant installer Atom en utilisant `apt-get`(ou `apt` sur Ubuntu):
+ 
+* `sudo apt-get install atom` 
+
+Vous pouvez également télécharger le package Atom .deb et l'installer directement:
+ 
+* `sudo dpkg -i atom-amd64.deb`
+ 
+* `sudo apt-get -f install` (Installer les dépendances d'Atom s'il leur manque)
+
+**Red Hat et CentOS (YUM) ou Fedora (DNF)**
+Pour installer Atom sur CentOS, Oracle Linux, Red Hat Enterprise Linux, Scientific Linux, Fedora ou des distributions associées qui utilisent les gestionnaires de packages YUM ou DNF, ajoutez notre référentiel de packages officiel à votre système en exécutant les commandes suivantes:
+
+sudo rpm --import https://packagecloud.io/AtomEditor/atom/gpgkey 
+sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/ el / 7 / \ $ basearch \ nenabled = 1 \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/yum.repos.d/atom.repo '
+Vous pouvez maintenant installer Atom en utilisant dnf(ou yumselon votre distribution):
+
+# Installer Atom 
+sudo dnf installer atom 
+# Installer Atom Beta 
+sudo dnf installer atom-beta
+Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
+
+# Sur les distributions basées sur YUM 
+sudo yum install -y atom.x86_64.rpm 
+# Sur les distributions basées sur DNF 
+sudo dnf install -y atom.x86_64.rpm
+SUSE (zypp)
+Pour installer Atom sur openSUSE ou d'autres distributions qui utilisent le gestionnaire de packages Zypp, ajoutez notre référentiel de packages officiel à votre système en exécutant les commandes suivantes:
+
+sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/el/7/ \ $ basearch \ nenabled = 1 \ ntype = rpm-md \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/zypp/repos.d/atom.repo ' 
+sudo zypper --gpg-auto-import-keys refresh
+Vous pouvez maintenant installer Atom en utilisant zypper:
+
+# Installer Atom 
+sudo zypper installer atom 
+# Installer Atom Beta 
+sudo zypper installer atom-beta
+Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
+
+sudo zypper dans -y atom.x86_64.rpm
+
 #### [b. Dépendances JamStatic]()
 
 Par défaut, le langage Ruby est installé sur les systèmes OSX, cependant il est nécessaire de faire une mise à jour afin de pouvoir installer les modules (appelés _**Gems**_) les plus récents via le gestionnaire de _**Ruby**_.
