@@ -26,7 +26,7 @@
 
 ***
 
-## [Avant toutes choses](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
+## [Avant toutes choses](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
 ***
 
@@ -40,13 +40,13 @@
 
 >Bref, c'est important de tâter de la ligne de commande, ce truc affreux avec du texte blanc sur un fond noir ... C'est ce que nous allons utiliser pour cloner ce projet, vous allez voir que ça va nous faciliter la vie par la suite. 
 
-### [I. IDE et dépendances]()
+### [I. IDE et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
 ***
 
-#### [a. Environnement de travail]()
+#### [a. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
-##### [Installation de Git]()
+##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
 Il est plus simple d'installer Git sur Linux en utilisant le gestionnaire de packages préféré de votre distribution Linux. Si vous préférez construire à partir des sources, vous pouvez trouver des archives tar sur [kernel.org](https://www.kernel.org/pub/software/scm/git/) .
 
@@ -113,7 +113,7 @@ RHEL et ses dérivés livrent généralement des versions plus anciennes de git.
 
 * `tazpkg get-install git`
 
-##### [Installation de Atom]()
+##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
 Vous pouvez installer Atom sur Linux à l'aide du gestionnaire de packages de votre distribution en le configurant pour utiliser l'un de nos référentiels de packages officiels. Cela vous permettra également de mettre à jour Atom lorsque de nouvelles versions sont publiées.
 
@@ -167,7 +167,7 @@ Vous pouvez également télécharger le package Atom .rpm et l'installer directe
 
 * `sudo zypper dans -y atom.x86_64.rpm`
 
-#### [b. Dépendances JamStatic]()
+#### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
 Par défaut, le langage Ruby est installé sur les systèmes OSX, cependant il est nécessaire de faire une mise à jour afin de pouvoir installer les modules (appelés _**Gems**_) les plus récents via le gestionnaire de _**Ruby**_.
 
@@ -193,7 +193,7 @@ Voilà, vous êtes prêt à utiliser Jekyll!
 
 ***
 
-### [II. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+### [II. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
 ![image](https://miro.medium.com/max/882/1*n5MnDrinAXeY2NpCX9H8cw.jpeg)
 
