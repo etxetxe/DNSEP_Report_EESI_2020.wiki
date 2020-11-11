@@ -17,12 +17,12 @@
 ## Sommaire : 
 
 ### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#avant-toutes-choses-)
-### [I. IDE et dépendances]()
-#### [a. Environnement de travail]()
-##### [Installation de Git]()
-##### [Installation de Atom]()
-#### [b. Dépendances JamStatic]()
-### [II. Clonage du dépôt de projet]()
+### [I. IDE et dépendances](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#i-ide-et-d%C3%A9pendances-1)
+#### [a. Environnement de travail](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#a-environnement-de-travail-1)
+##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#installation-de-git-1)
+##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#installation-de-atom-1)
+#### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#b-d%C3%A9pendances-jamstatic-1)
+### [II. Clonage du dépôt de projet](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#ii-clonage-du-d%C3%A9p%C3%B4t-de-projet-1)
 
 ***
 
