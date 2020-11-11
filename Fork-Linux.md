@@ -165,7 +165,7 @@ Vous pouvez maintenant installer Atom en utilisant `zypper`:
 
 Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
 
-* `sudo zypper dans -y atom.x86_64.rpm`
+* `sudo zypper in -y atom.x86_64.rpm`
 
 #### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
