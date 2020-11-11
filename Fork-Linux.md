@@ -48,13 +48,70 @@
 
 ##### [Installation de Git]()
 
-Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
+Il est plus simple d'installer Git sur Linux en utilisant le gestionnaire de packages préféré de votre distribution Linux. Si vous préférez construire à partir des sources, vous pouvez trouver des archives tar sur [kernel.org](https://www.kernel.org/pub/software/scm/git/) .
 
-Pour installer Atom, exécutez la commande suivante à partir du _**Terminal pour Mac**_ :
+**Debian / Ubuntu**
 
-* `brew cask install atom`
+Pour la dernière version stable de votre version de Debian / Ubuntu :
 
-Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou `atom -v` avec le _**Terminal pour Mac**_, ou consultez Flight-Manual pour les instructions d'utilisation.
+* `apt-get install git`
+
+Pour Ubuntu, ce PPA fournit la dernière version stable en amont de Git
+
+* `add-apt-repository ppa:git-core/ppa`,`apt update`,`apt install git`
+
+**Fedora**
+
+* `yum install git` (jusqu'à Fedora 21)
+* `dnf install git` (Fedora 22 et versions ultérieures)
+
+**Gentoo**
+
+* `emerge --ask --verbose dev-vcs/git`
+
+**Arch Linux**
+
+* `pacman -S git`
+
+**openSUSE**
+
+* `zypper install git`
+
+**Mageia**
+
+* `urpmi git`
+
+**Nix / NixOS**
+
+* `nix-env -i git`
+
+**FreeBSD**
+
+* `pkg install git`
+
+**Solaris 9/10/11 ( OpenCSW )**
+
+* `pkgutil -i git`
+
+**Solaris 11 Express**
+
+* `pkg install developer/versioning/git`
+
+**OpenBSD**
+
+* `pkg_add git`
+
+**Alpin**
+
+* `apk add git`
+
+**Red Hat Enterprise Linux, Oracle Linux, CentOS, Scientific Linux, et al.**
+
+RHEL et ses dérivés livrent généralement des versions plus anciennes de git. Vous pouvez télécharger une archive tar et construire à partir des sources, ou utiliser un référentiel tiers tel que le projet communautaire IUS pour obtenir une version plus récente de git.
+
+**Slitaz**
+
+* `tazpkg get-install git`
 
 ##### [Installation de Atom]()
 
