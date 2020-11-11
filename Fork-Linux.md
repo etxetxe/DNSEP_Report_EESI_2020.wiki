@@ -137,36 +137,35 @@ Vous pouvez également télécharger le package Atom .deb et l'installer directe
 * `sudo apt-get -f install` (Installer les dépendances d'Atom s'il leur manque)
 
 **Red Hat et CentOS (YUM) ou Fedora (DNF)**
+
 Pour installer Atom sur CentOS, Oracle Linux, Red Hat Enterprise Linux, Scientific Linux, Fedora ou des distributions associées qui utilisent les gestionnaires de packages YUM ou DNF, ajoutez notre référentiel de packages officiel à votre système en exécutant les commandes suivantes:
 
-sudo rpm --import https://packagecloud.io/AtomEditor/atom/gpgkey 
-sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/ el / 7 / \ $ basearch \ nenabled = 1 \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/yum.repos.d/atom.repo '
-Vous pouvez maintenant installer Atom en utilisant dnf(ou yumselon votre distribution):
+* `sudo rpm --import https://packagecloud.io/AtomEditor/atom/gpgkey`
+* `sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/ el / 7 / \ $ basearch \ nenabled = 1 \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/yum.repos.d/atom.repo '`
 
-# Installer Atom 
-sudo dnf installer atom 
-# Installer Atom Beta 
-sudo dnf installer atom-beta
+Vous pouvez maintenant installer Atom en utilisant `dnf`(ou `yum` selon votre distribution):
+
+* `sudo dnf install atom`
+
 Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
+ 
+* `sudo yum install -y atom.x86_64.rpm` (Sur les distributions basées sur YUM) 
+* `sudo dnf install -y atom.x86_64.rpm` (Sur les distributions basées sur DNF)
 
-# Sur les distributions basées sur YUM 
-sudo yum install -y atom.x86_64.rpm 
-# Sur les distributions basées sur DNF 
-sudo dnf install -y atom.x86_64.rpm
-SUSE (zypp)
+**SUSE (zypp)**
+
 Pour installer Atom sur openSUSE ou d'autres distributions qui utilisent le gestionnaire de packages Zypp, ajoutez notre référentiel de packages officiel à votre système en exécutant les commandes suivantes:
 
-sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/el/7/ \ $ basearch \ nenabled = 1 \ ntype = rpm-md \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/zypp/repos.d/atom.repo ' 
-sudo zypper --gpg-auto-import-keys refresh
-Vous pouvez maintenant installer Atom en utilisant zypper:
+* `sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/el/7/ \ $ basearch \ nenabled = 1 \ ntype = rpm-md \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/zypp/repos.d/atom.repo '`
+* `sudo zypper --gpg-auto-import-keys refresh`
 
-# Installer Atom 
-sudo zypper installer atom 
-# Installer Atom Beta 
-sudo zypper installer atom-beta
+Vous pouvez maintenant installer Atom en utilisant `zypper`:
+
+* `sudo zypper install atom` 
+
 Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
 
-sudo zypper dans -y atom.x86_64.rpm
+* `sudo zypper dans -y atom.x86_64.rpm`
 
 #### [b. Dépendances JamStatic]()
 
