@@ -65,9 +65,27 @@ Vous aurez besoin d'utiliser l'outil [Windows Powershell](https://fr.wikipedia.o
 
 ***
 
-Il est maintenant de se familiariser avec l'interface en ligne de commande : 
+Il est maintenant temps de se familiariser avec l'interface en ligne de commande : 
 
-* `PS C:\Users\'SESSION'>` : `PS` désigne ici **Powershell**
+* `PS C:\Users\'SESSION'>` : `PS` désigne ici **Powershell** tandis que `C:\Users\'SESSION'` désigne le niveau de profondeur de la racine du système _ici au niveau session d'utilisateur avec_ `'SESSION'` _comme nom de session_ et `>` indique qu'une commande est prête à être tapée.
+
+* Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `C:\Users\'SESSION'`.
+
+* Entrer `ls` vous indiquera l'ensemble des fichiers et dossiers de votre racine système.
+
+* `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `PS C:\Users\'SESSION'\Desktop>` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
+
+Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode administrateur**_, recherchez le programme dans la barre de recherche comme précédemment décrit - _voir au-dessus_ - et clic-droit sur l'icône correspondante pour sélectionner `Exécuter en mode administrateur`, la racine du système s'affichera sur `C:\WINDOWS\System32`
+
+***
+
+> Pour des raisons de sécurité et pour éviter de compromettre le système, il ne faut jamais dupliquer ou écrire directement dans cette racine dossier, lorsque le système est amené à effectuer des actions qui modifie le dossier, notamment lors d'une installation, il faudra valider la fenêtre de _**contrôle de compte d'utilisateur**_ pour valider l'opération.
+
+***
+
+> Contrairement aux systèmes UNIX, Windows ne défini pas spécifiquement de niveau de privilège d'accès aux données, n'importe qui peut, muni du mot de passe de session, écrire, modifier, dupliquer ou supprimer des fichiers et dossiers, ce qui rend la gestion de la sécurité générale délicate.
+
+> Pour  
 
 ***
 
