@@ -182,6 +182,10 @@ Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherch
 
 Doté de nombreuses aides à la lecture et à l'écriture, le logiciel est également extensible via de nombreuses extensions rassemblées dans un gestionnaire de paquet intégré.
 
+![image](https://i.ytimg.com/vi/Y6PoRK0yBLg/maxresdefault.jpg)
+
+![image](https://atom-ide-community.github.io/assets/images/screenshot-linter.png)
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
 
 Pour installer _**Atom**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
@@ -192,7 +196,13 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` 
 
 ***
 
+> Le projet à forker est composé de nombreux fichiers reliés par un ensemble de dépendances qui en assurent la structure, la description des différents modules et leurs interactions seront décrit ultérieurement dans un autre wiki.
+
+***
+
 ##### [Installation de MinGW-w64](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+
+[MinGW-w64](https://en.wikipedia.org/wiki/Mingw-w64) est une adaptation de l'environnement de développement du projet [GNU GCC](https://fr.wikipedia.org/wiki/GNU_Compiler_Collection) pour Windows et permet l'utilisation des fonctions de Linux sur ce système, dont les commandes UNIX usuels.
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_MinGW64.png)
 
@@ -201,6 +211,10 @@ Pour installer la bibliothèque _**MinGW-W64**_, exécutez la commande suivante 
 * `choco install mingw`
 
 Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement installée en exécutant `gcc -v` ou `g++ -v` avec l'_**Invité de Commande**_, ou consultez [Documentation](http://mingw-w64.org/doku.php/documentation) pour les instructions d'utilisation.
+
+***
+
+> 
 
 ***
 
