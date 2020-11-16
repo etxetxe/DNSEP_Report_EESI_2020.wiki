@@ -132,13 +132,23 @@ Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas r
 
 * `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
 
+***
+
+> Nous avons affaire ici à un script spécifique au terminal **Powershell**, cas particulier qui ne sera pas commenté pour ne pas complexifier l'affaire puisque les prochaines action feront spécifiquement appel à des interpréteurs de commande de type [Shell Unix](https://fr.wikipedia.org/wiki/Shell_Unix)
+
+***
+
 4. Attendez quelques secondes que la commande se termine.
 
-5. Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Chocolatey! Tapez `choco` ou `choco -?` maintenant, ou consultez [Getting Started](https://chocolatey.org/docs/getting-started) pour les instructions d'utilisation.
+5. Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Chocolatey! Tapez `choco` ou `choco -?` maintenant, ou consultez [Getting Started](https://chocolatey.org/docs/getting-started) pour les instructions d'utilisation. 
 
 ***
 
 #### [b. Installation de _Chocolatey GUI_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+
+***
+
+Il est possible d'utiliser une interface graphique pour faciliter l'interaction avec les différents éléments du gestionnaire de paquet, néanmoins, cela n'enlève pas la nécessité de connaître les opérations en ligne de commande.
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_mainscreen.png)
 
@@ -165,6 +175,12 @@ Entrez le nom du logiciel que vous souhaitez installer dans la barre de recherch
 ***
 
 ##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+
+***
+
+[Atom](https://fr.wikipedia.org/wiki/Atom_(%C3%A9diteur_de_texte)) est un éditeur de texte mais surtout un _**environnement de développement intégré**_ - ou **IDE** - c'est à dire que le logiciel contient des modules qui lui permettent de gérer un grand nombre d'option dans le traitement de texte, tel que l'indexation des commandes de langage ou l'interprétation des _brackets_ - c'est à dire qu'il repère au sein d'un fichier texte les éléments qui permettent l'exécution du code.
+
+Doté de nombreuses aides à la lecture et à l'écriture, le logiciel est également extensible via de nombreuses extensions rassemblées dans un gestionnaire de paquet intégré.
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_atom.png)
 
