@@ -49,6 +49,28 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+> Avant toute chose, il semble nécessaire de rappeler que Windows constitue un cas particulier dans cette série de tutoriels de par ses caractéristiques : il n'intègre pas les commandes usuelles UNIX de base, il sera nécessaire de palier à cet inconvénient en premier lieu afin de travailler dans les meilleurs conditions.
+
+***
+
+Vous aurez besoin d'utiliser l'outil [Windows Powershell](https://fr.wikipedia.org/wiki/Windows_PowerShell), pour ouvrir le programme, appuyez sur le bouton Démarrer de votre clavier puis entrez la recherche correspondante.
+
+***
+
+![image](https://lecrabeinfo.net/app/uploads/2020/04/ouvrir-powershell-windows-10-menu-demarrer-5e8af9b1b8f85.jpg)
+
+![image](https://evotec.xyz/wp-content/uploads/2019/02/img_5c6c7909c2afc.png)
+
+![image](https://asset.conrad.com/media10/isa/160267/c1/-/fr/002180367PI00/image.jpg)
+
+***
+
+Il est maintenant de se familiariser avec l'interface en ligne de commande : 
+
+* `PS C:\Users\'SESSION'>` : `PS` désigne ici **Powershell**
+
+***
+
 ### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ***
@@ -57,7 +79,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
-[Chocolatey](https://en.wikipedia.org/w/index.php?title=NuGet&action=edit&section=2) est un gestionnaire de packages et un installateur de niveau machine en ligne de commande pour les logiciels Windows. Il utilise l'infrastructure de packaging NuGet et Windows PowerShell pour simplifier le processus de téléchargement et d'installation des logiciels. [11]
+[Chocolatey](https://en.wikipedia.org/wiki/NuGet#Chocolatey) est un gestionnaire de packages et un installateur de niveau machine en ligne de commande pour les logiciels Windows. Il utilise l'infrastructure de packaging NuGet et Windows PowerShell pour simplifier le processus de téléchargement et d'installation des logiciels. [11]
 
 #### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
