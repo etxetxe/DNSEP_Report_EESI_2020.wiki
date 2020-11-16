@@ -51,9 +51,13 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ### [I. _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
+***
+
 ![image](https://chocolatey.org/content/images/icon_slogan.png)
 
 ***
+
+[Chocolatey](https://en.wikipedia.org/w/index.php?title=NuGet&action=edit&section=2) est un gestionnaire de packages et un installateur de niveau machine en ligne de commande pour les logiciels Windows. Il utilise l'infrastructure de packaging NuGet et Windows PowerShell pour simplifier le processus de téléchargement et d'installation des logiciels. [11]
 
 #### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
