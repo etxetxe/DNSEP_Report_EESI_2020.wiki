@@ -214,11 +214,17 @@ Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement 
 
 ***
 
-> 
+> L'installation de Git ci-dessous permet également d'installer directement l'environnement GNU-GCC, cette étape est un commentaire pour décrire en détail les briques essentielles pour travailler sur notre projet.
 
 ***
 
 ##### [Installation de Git](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
+
+***
+
+> « je ne suis qu'un sale égocentrique, donc j'appelle tous mes projets d'après ma propre personne. D'abord Linux, puis _[Connard](https://www.wordreference.com/enfr/git)_. » _**Linus Torvalds, PC World**_
+
+***
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git_install.png)
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_git.png)
@@ -229,6 +235,12 @@ Pour installer _**Git**_, exécutez les commande suivantes à partir de l'_**Inv
 * `choco install git.install`
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Git! Tapez `git version` avec l'_**Invité de Commande**_, ou consultez [Documentation](https://git-scm.com/doc) pour les instructions d'utilisation.
+
+Pour ouvrir le programme **Git Bash**, appuyez sur le bouton Démarrer de votre clavier puis entrez la recherche correspondante.
+
+***
+
+![image](https://i.stack.imgur.com/tBfID.png)
 
 ***
 
