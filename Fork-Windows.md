@@ -246,6 +246,22 @@ Pour ouvrir le programme **Git Bash**, appuyez sur le bouton Démarrer de votre 
 
 #### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
+***
+
+**JavaScript**
+
+Les fonctionnalités dynamiques sont gérées par JavaScript. Vous êtes libres d’utiliser la bibliothèque ou le framework que vous voulez.
+
+**APIs**
+
+Les opérations côté serveur sont abstraites sous forme d’APIs réutilisables, accessibles en HTTPS à l’aide de JavaScript. Ces opérations peuvent être déléguées à des services tiers ou bien à vos propres fonctions.
+
+**Markup**
+
+Les sites web sont servis sous forme de fichiers HTML statiques. Ces fichiers peuvent être générés à partir de fichiers source, comme du Markdown, à l’aide d’un générateur de site statique.
+
+***
+
 Bien que Windows ne soit pas une plate-forme officiellement prise en charge, il peut être utilisé pour exécuter _**Jekyll**_ avec les réglages appropriés.
 
 Le moyen le plus simple d'installer _**Ruby**_ et _**Jekyll**_ consiste à utiliser [RubyInstaller](https://rubyinstaller.org/downloads/) pour Windows.
