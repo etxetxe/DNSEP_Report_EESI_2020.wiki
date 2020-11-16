@@ -94,7 +94,7 @@ Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode admin
 
 > Contrairement aux systèmes UNIX, Windows ne défini pas spécifiquement de niveau de privilège d'accès aux données, n'importe qui peut, muni du mot de passe de session, écrire, modifier, dupliquer ou supprimer des fichiers et dossiers, ce qui rend la gestion de la sécurité générale délicate.
 
-> Pour  
+> Pour éviter les intrusions malveillantes, Windows vérifie systématiquement qu'un logiciel possède une signature électronique qui atteste de sa conformité avec le système ; cependant, tout les programme ne le possèdent pas, notamment la plupart des projets multiplateforme de petite taille. Il est cependant possible de définir un script de [hachage cryptographique](https://fr.wikipedia.org/wiki/Md5sum) à exécuter dans le terminal.
 
 ***
 
@@ -102,11 +102,19 @@ Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode admin
 
 ***
 
-![image](https://chocolatey.org/content/images/icon_slogan.png)
+[Chocolatey](https://en.wikipedia.org/wiki/NuGet#Chocolatey) est un [gestionnaire de packages](https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets) et un installateur de niveau machine en ligne de commande pour les logiciels Windows. Il utilise l'infrastructure de packaging **NuGet** et Windows **PowerShell** pour simplifier le processus de téléchargement et d'installation des logiciels.
+
+Un paquet est une archive - _fichier compressé_ - comprenant les fichiers informatiques, les informations et procédures nécessaires à l'installation d'un logiciel sur un système d'exploitation au sein d'un _agrégat logiciel_, en s'assurant de la cohérence fonctionnelle du système ainsi modifié.
 
 ***
 
-[Chocolatey](https://en.wikipedia.org/wiki/NuGet#Chocolatey) est un gestionnaire de packages et un installateur de niveau machine en ligne de commande pour les logiciels Windows. Il utilise l'infrastructure de packaging NuGet et Windows PowerShell pour simplifier le processus de téléchargement et d'installation des logiciels. [11]
+> C'est en effet au niveau de la racine `C:\WINDOWS\System32` où vont se placer les fichiers d'exécution des programme qui seront référencés dans la base de donnée, il est donc important que leurs chemins d'accès soient correctement établis dès l'installation, d'où le choix d'un gestionnaire de paquet à la place d'un [assistant d'installation](https://fr.wikipedia.org/wiki/Assistant_(logiciel))
+
+***
+
+![image](https://chocolatey.org/content/images/icon_slogan.png)
+
+***
 
 #### [a. Installation de _Chocolatey_](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
