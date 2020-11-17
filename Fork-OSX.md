@@ -88,11 +88,25 @@ Toute les commandes UNIX sont disponibles dès le départ, pour plus d'informati
 
 Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
 
+[Atom](https://fr.wikipedia.org/wiki/Atom_(%C3%A9diteur_de_texte)) est un éditeur de texte mais surtout un _**environnement de développement intégré**_ - ou **IDE** - c'est à dire que le logiciel contient des modules qui lui permettent de gérer un grand nombre d'option dans le traitement de texte, tel que l'indexation des commandes de langage ou l'interprétation des _brackets_ - c'est à dire qu'il repère au sein d'un fichier texte les éléments qui permettent l'exécution du code.
+
+Doté de nombreuses aides à la lecture et à l'écriture, le logiciel est également extensible via de nombreuses extensions rassemblées dans un gestionnaire de paquet intégré.
+
+![image](https://i.ytimg.com/vi/Y6PoRK0yBLg/maxresdefault.jpg)
+
+![image](https://atom-ide-community.github.io/assets/images/screenshot-linter.png)
+
 Pour installer Atom, exécutez la commande suivante à partir du _**Terminal pour Mac**_ :
 
 * `brew cask install atom`
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou `atom -v` avec le _**Terminal pour Mac**_, ou consultez Flight-Manual pour les instructions d'utilisation.
+
+***
+
+> Le projet à forker est composé de nombreux fichiers reliés par un ensemble de dépendances qui en assurent la structure, la description des différents modules et leurs interactions seront décrit ultérieurement dans un autre wiki.
+
+***
 
 #### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
