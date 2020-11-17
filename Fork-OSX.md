@@ -52,6 +52,12 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+![image](https://www.techjunkie.com/wp-content/uploads/2017/10/Search.jpg)
+
+![image](https://eshop.macsales.com/blog/wp-content/uploads/2016/12/DefaultTerminal1280.jpg)
+
+***
+
 ## [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
 ![image](https://brew.sh/assets/img/homebrew-social-card.png)
