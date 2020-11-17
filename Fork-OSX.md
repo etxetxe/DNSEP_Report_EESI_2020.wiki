@@ -92,7 +92,7 @@ Passons à l'installation des éléments qui constitueront l'environnement de d�
 
 Doté de nombreuses aides à la lecture et à l'écriture, le logiciel est également extensible via de nombreuses extensions rassemblées dans un gestionnaire de paquet intégré.
 
-![image](https://i.ytimg.com/vi/Y6PoRK0yBLg/maxresdefault.jpg)
+![image](https://i.ytimg.com/vi/ErpALj-8l5M/maxresdefault.jpg)
 
 ![image](https://atom-ide-community.github.io/assets/images/screenshot-linter.png)
 
