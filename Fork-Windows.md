@@ -98,6 +98,8 @@ Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode admin
 
 > Contrairement aux systèmes UNIX, Windows ne défini pas spécifiquement de niveau de privilège d'accès aux données, n'importe qui peut, muni du mot de passe de session, écrire, modifier, dupliquer ou supprimer des fichiers et dossiers, ce qui rend la gestion de la sécurité générale délicate.
 
+***
+
 > Pour éviter les intrusions malveillantes, Windows vérifie systématiquement qu'un logiciel possède une signature électronique qui atteste de sa conformité avec le système ; cependant, tout les programme ne le possèdent pas, notamment la plupart des projets multiplateforme de petite taille. Il est cependant possible de définir un script de [hachage cryptographique](https://fr.wikipedia.org/wiki/Md5sum) à exécuter dans le terminal.
 
 ***
