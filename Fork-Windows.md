@@ -278,6 +278,12 @@ _**RubyInstaller**_ est un programme d'installation autonome basé sur Windows q
 
 2. Exécutez `ridk install` durant la dernière étape de l'assistant d'installation. Ceci est nécessaire pour installer des gemmes avec des extensions natives. Vous pouvez trouver des informations supplémentaires à ce sujet dans la [RubyInstaller Documentation](https://github.com/oneclick/rubyinstaller2#using-the-installer-on-a-target-system)
 
+***
+
+> Une _**Gem**_ est un paquet du dépôt _Rubygems_ qui permet d'ajouter de nouvelles fonctions à un programme possédant une dépendance _Ruby_. Les dépendances suivantes permettent d'installer le générateur de site statique _**Jekyll**_.
+
+***
+
 3. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement `PATH` deviennent effectives. Installez Jekyll et Bundler en utilisant `gem install jekyll bundler`
 
 4. Vérifiez si Jekyll a été correctement installé: `jekyll -v`
@@ -292,14 +298,30 @@ Voilà, vous êtes prêt à utiliser Jekyll!
 
 Avant toute chose, il convient de rappeler que, malgré leurs affinités et la manière dont ils sont amenés à être utilisé, ces deux logiciels restent utilisable de manière indépendante :
 
-* [_**Git**_](https://git-scm.com/) est un logiciel libre, open-source, en local et décentralisé de _versioning_ c'est à dire que tout le monde héberge sa propre instance de fichiers ou de programme source, il est ainsi possible de travailler sur une version propre d'une instance et d'en partager les sources sans impacter les versions des autres développeu.r.e.s
+* [_**Git**_](https://fr.wikipedia.org/wiki/Git) est un logiciel libre, open-source, en local et décentralisé de _versioning_ c'est à dire que tout le monde héberge sa propre instance de fichiers ou de programme source, il est ainsi possible de travailler sur une version propre d'une instance et d'en partager les sources sans impacter les versions des autres développeu.r.e.s
 * [_**GitHub**_](https://github.com/) est un ensemble de services comprenant un système de dépôt au sein d'une base de donnée référencé, un gestionnaire et éditeur de fichier sous forme d'application web et bien d'autres, basé sur Git mais sous forme d'un système centralisé ou les développeurs travaillent et uploadent leurs instances modifiées sur le même dépôt.
 
-Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX_ sur _Windows_, par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
+Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX_ sur _Windows_.
 
-On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
+Pour ouvrir le programme, appuyez sur le bouton Démarrer de votre clavier puis entrez la recherche correspondante.
+
+Par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
+
+***
+
+On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers
+
+***
 
 1. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status` puis `bundle exec jekyll serve`
+
+***
+
+> Cette commande permet de se déplacer sur le répertoire `Documents` puis d'utiliser la fonction `clone` de git pour récupérer une copie du dépôt de fichiers à l'adresse indiqué pour l'installer au niveau du répertoire actuel `Documents` puis de créer une nouvelle instance appellé `Start` avant d'avant d'afficher un `status` ou un rapport du dépôt en enregistré en local.
+
+> La commande suivante permet d'exécuter sur un port réseau local - _à l'adresse `localhost:4000` - un déploiement du site généré.
+
+***
 
 2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
 
