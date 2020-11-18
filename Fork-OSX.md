@@ -88,9 +88,15 @@ Il est maintenant temps de se familiariser avec l'interface en ligne de commande
 
 ## [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
-[Homebrew](https://en.wikipedia.org/wiki/NuGet#Chocolatey) est un [gestionnaire de packages](https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets) et un installateur de niveau machine en ligne de commande pour Mac OSX et les systèmes UNIX en général. Il est construit en _Ruby_ et permet d'installer les dépendances manquantes telle que la _[**GNU Compiler Collection**](https://fr.wikipedia.org/wiki/GNU_Compiler_Collection)_ pour travailler avce différents langages de programmation.
+[Homebrew](https://en.wikipedia.org/wiki/NuGet#Chocolatey) est un [gestionnaire de packages](https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets) et un installateur de niveau machine en ligne de commande pour Mac OSX et les systèmes UNIX en général. Il est construit en _Ruby_ et permet d'installer les dépendances manquantes telle que la _[**GNU Compiler Collection**](https://fr.wikipedia.org/wiki/GNU_Compiler_Collection)_ pour travailler avec différents langages de programmation.
 
 Un paquet est une archive - _fichier compressé_ - comprenant les fichiers informatiques, les informations et procédures nécessaires à l'installation d'un logiciel sur un système d'exploitation au sein d'un _agrégat logiciel_, en s'assurant de la cohérence fonctionnelle du système ainsi modifié.
+
+***
+
+> C'est en effet au niveau de la racine `/usr/bin` où vont se placer les fichiers d'exécution des programme qui seront référencés dans la base de donnée, il est donc important que leurs chemins d'accès soient correctement établis dès l'installation, d'où le choix d'un gestionnaire de paquet à la place d'un [assistant d'installation](https://fr.wikipedia.org/wiki/Assistant_(logiciel)).
+
+***
 
 ![image](https://brew.sh/assets/img/homebrew-social-card.png)
 
@@ -101,6 +107,12 @@ Pour installer le gestionnaire de paquet _**Brew**_ :
 1. Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme.
 
 2. Exécutez `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"` puis entrez le mot de passe d'administrateur de votre système (en général votre mot de passe de session) pour installer les paquets.
+
+***
+
+> Comme tout système UNIX, un mot de passe de super-administrateur ou _**sudo**_ vous sera systématiquement demandé dans les cas ou le système est amené à écrire dans les fichiers de configuration, notamment lors d'une installation, afin de valider chaque action. Vous pouvez cependant passer en mode _**root**_ avec le commande `sudo su` puis votre mot de passe _**sudo**_
+
+***
 
 3. Attendez quelques secondes que la commande se termine.
 
@@ -138,6 +150,24 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou
 
 #### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
 
+***
+
+Avant toute chose, il convient de décrire brièvement le [flux de travail](https://fr.wikipedia.org/wiki/Workflow) sur le projet de notre site : 
+
+* l'objectif est de pouvoir mettre à jour régulièrement le site par l'ajout de nouveaux articles, leurs rédactions doivent se faire de manière claire et simple avec des redirections de liens pour le vocabulaire et les chapitre pour pouvoir les modifier à la volé.
+
+* Le mémoire fait appel à des fonctionnalités dynamique en JavaScript pour rechercher un mot dans un moteur de recherche ou convertir du HTML en PDF.
+
+La solution a été d'utiliser un [générateur de site statique](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) qui convertis des fichiers [Markdown](https://fr.wikipedia.org/wiki/Markdown) en [HTML](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language) tout en intégrant des appels de fonctions dynamique en [front-end](https://fr.wikipedia.org/wiki/Frontal_(serveur)) sans avoir besoin d'utiliser une base de donnée en [back-end](https://fr.wikipedia.org/wiki/Backend).
+
+Écrit en [Ruby](https://fr.wikipedia.org/wiki/Ruby), [Jekyll](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) est un logiciel qui permet de générer les fichiers de conversions, d'appel et de dépendance nécessaire pour modifier le site à la volée une fois uploadé. Ce type de [pipeline](https://fr.wikipedia.org/wiki/Tube_(informatique)) porte le nom de [Jamstack](https://jamstatic.fr/2019/02/07/c-est-quoi-la-jamstack/).
+
+***
+
+![image](https://jekyllrb.com/img/jekyll-og.png)
+
+***
+
 Par défaut, le langage Ruby est installé sur les systèmes OSX, cependant il est nécessaire de faire une mise à jour afin de pouvoir installer les modules (appelés _**Gems**_) les plus récents via le gestionnaire de _**Ruby**_.
 
 L'outil RVM est un outil entièrement dédié à la gestion des versions du langage Ruby sur votre ordinateur. Il s'agit en effet de l'acronyme de Ruby Version Manager. 
@@ -171,14 +201,35 @@ Avant toute chose, il convient de rappeler que, malgré leurs affinités et la m
 * [_**Git**_](https://git-scm.com/) est un logiciel libre, open-source, en local et décentralisé de _versioning_ c'est à dire que tout le monde héberge sa propre instance de fichiers ou de programme source, il est ainsi possible de travailler sur une version propre d'une instance et d'en partager les sources sans impacter les versions des autres développeu.r.e.s
 * [_**GitHub**_](https://github.com/) est un ensemble de services comprenant un système de dépôt au sein d'une base de donnée référencé, un gestionnaire et éditeur de fichier sous forme d'application web et bien d'autres, basé sur Git mais sous forme d'un système centralisé ou les développeurs travaillent et uploadent leurs instances modifiées sur le même dépôt.
 
-Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX_ sur _Windows_, par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
+Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme correspondant, un invité de commande devrait s'ouvrir ...
 
-On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
+Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
 
-1. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status` puis `bundle exec jekyll serve`
+1. Vérifiez si Git a été correctement installé: `git -v`
 
-2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
+***
 
-3. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
+On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers : 
+
+***
+
+2. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status`.
+
+***
+
+> Cette commande permet de se déplacer sur le répertoire `Documents` puis d'utiliser la fonction `clone` de git pour récupérer une copie du dépôt de fichiers à l'adresse indiqué pour l'installer au niveau du répertoire actuel `Documents` puis de créer une nouvelle instance appellé `Start` avant d'avant d'afficher un `status` ou un rapport du dépôt enregistré en local.
+
+***
+
+3. Exécutez maintenant `bundle exec jekyll serve`.
+
+***
+> La commande suivante permet d'exécuter sur un port réseau local - _à l'adresse `localhost:4000` - un déploiement du site généré.
+
+***
+
+4. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`.
+
+5. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
 
 Vous êtes maintenant prêt à développer sur votre nouveau projet ! Exécutez `atom .` pour débuter sur l'éditeur de code _**Atom**_.
