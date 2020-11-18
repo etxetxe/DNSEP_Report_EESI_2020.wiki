@@ -10,6 +10,10 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+> Les images présentés dans cette page de tutoriel sont uniquement à but illustratif et, pour des raisons de multiplicités de versions et de type de système, ne sont pas représentatifs de l'aspect visuel final de votre projet et dépendances.
+
+***
+
 ## Méthode pour OSX
 
 ---
@@ -52,6 +56,16 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+> Avant toute chose, il semble nécessaire de rappeler que OSX est un système UNIX de base, avec un ensemble d'outil déjà présent tel que le _**Terminal pou Mac**_ et ses commandes usuelles, le système de version _**Git**_ ainsi qu'une version de _**Ruby**_ spécifique aux Mac. Néanmoins, va être nécessaire d'installer des modules manquants pour être réellement efficace.
+
+***
+
+Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme correspondant, un invité de commande devrait s'ouvrir ...
+
+Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
+
+***
+
 ![image](https://www.techjunkie.com/wp-content/uploads/2017/10/Search.jpg)
 
 ![image](https://eshop.macsales.com/blog/wp-content/uploads/2016/12/DefaultTerminal1280.jpg)
@@ -60,7 +74,23 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+Il est maintenant temps de se familiariser avec l'interface en ligne de commande : 
+
+`PS C:\Users\'SESSION'>` : `PS` désigne ici **Powershell** tandis que `C:\Users\'SESSION'` désigne le niveau de profondeur de la racine du système _ici au niveau session d'utilisateur avec_ `'SESSION'` _comme nom de session_ et `>` indique qu'une commande est prête à être tapée.
+
+* Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `C:\Users\'SESSION'`.
+
+* Entrer `ls` vous indiquera l'ensemble des fichiers et dossiers de votre racine système.
+
+* `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `PS C:\Users\'SESSION'\Desktop>` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
+
+***
+
 ## [I. Homebrew](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX#sommaire-)
+
+[Homebrew](https://en.wikipedia.org/wiki/NuGet#Chocolatey) est un [gestionnaire de packages](https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets) et un installateur de niveau machine en ligne de commande pour Mac OSX et les systèmes UNIX en général. Il est construit en _Ruby_ et permet d'installer les dépendances manquantes telle que la _[**GNU Compiler Collection**](https://fr.wikipedia.org/wiki/GNU_Compiler_Collection)_ pour travailler avce différents langages de programmation.
+
+Un paquet est une archive - _fichier compressé_ - comprenant les fichiers informatiques, les informations et procédures nécessaires à l'installation d'un logiciel sur un système d'exploitation au sein d'un _agrégat logiciel_, en s'assurant de la cohérence fonctionnelle du système ainsi modifié.
 
 ![image](https://brew.sh/assets/img/homebrew-social-card.png)
 
@@ -68,9 +98,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 Pour installer le gestionnaire de paquet _**Brew**_ : 
 
-1. Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme correspondant, un invité de commande devrait s'ouvrir ...
-
-Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
+1. Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme.
 
 2. Exécutez `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"` puis entrez le mot de passe d'administrateur de votre système (en général votre mot de passe de session) pour installer les paquets.
 
