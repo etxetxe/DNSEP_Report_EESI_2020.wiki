@@ -6,7 +6,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
-> Le tutoriel qui suit est amené à utiliser un jargon informatique qui n'est pas directement référencé dans le lexique de mon mémoire, je souhaite m'adresser ici aux néophytes dans le vocabulaire le plus accessible possible afin que les opérations décrites plus bas puissent être exécutés en explicitant chaque étape, soit par une mise au point ou soit par une redirection vers une ressource annexe.
+> Pour des raisons de multiplicité des configurations sur Linux, je vais considérez que vous êtes déjà initié aux rudiments de la ligne de commande, vous pouvez vous référer à la page pour [OSX](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX) afin d'avoir une installation pas-à-pas.
 
 ***
 
