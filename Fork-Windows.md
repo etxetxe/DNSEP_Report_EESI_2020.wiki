@@ -244,11 +244,15 @@ Pour ouvrir le programme **Git Bash**, appuyez sur le bouton Démarrer de votre 
 
 ***
 
-Avant toute chose, il convient de décrire brièvement le [flux de travail](https://fr.wikipedia.org/wiki/Workflow) sur le projet de notre site : 
-
 #### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ***
+
+Avant toute chose, il convient de décrire brièvement le [flux de travail](https://fr.wikipedia.org/wiki/Workflow) sur le projet de notre site : 
+
+* l'objectif est de pouvoir mettre à jour régulièrement le site par l'ajout de nouveaux articles, leurs rédactions doivent se faire de manière claire et simple avec des redirections de liens pour le vocabulaire et les chapitre pour pouvoir les modifier à la volé.
+
+* Le mémoire fait appel à des fonctionnalités dynamique en JavaScript pour rechercher un mot dans un moteur de recherche ou convertir du HTML en PDF
 
 **JavaScript**
 
