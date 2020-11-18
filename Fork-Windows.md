@@ -10,6 +10,10 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+> Les images présentés dans cette page de tutoriel sont uniquement à but illustratif et, pour des raisons de multiplicités de versions et de type de système, ne sont pas représentatifs de l'aspect visuel final de votre projet et dépendances.
+
+***
+
 ## Méthode pour Windows
 
 ***
@@ -257,6 +261,10 @@ Avant toute chose, il convient de décrire brièvement le [flux de travail](http
 La solution a été d'utiliser un [générateur de site statique](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) qui convertis des fichiers [Markdown](https://fr.wikipedia.org/wiki/Markdown) en [HTML](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language) tout en intégrant des appels de fonctions dynamique en [front-end](https://fr.wikipedia.org/wiki/Frontal_(serveur)) sans avoir besoin d'utiliser une base de donnée en [back-end](https://fr.wikipedia.org/wiki/Backend).
 
 Écrit en [Ruby](https://fr.wikipedia.org/wiki/Ruby), [Jekyll](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) est un logiciel qui permet de générer les fichiers de conversions, d'appel et de dépendance nécessaire pour modifier le site à la volée une fois uploadé. Ce type de [pipeline](https://fr.wikipedia.org/wiki/Tube_(informatique)) porte le nom de [Jamtsack](https://jamstatic.fr/2019/02/07/c-est-quoi-la-jamstack/).
+
+***
+
+![image](https://jekyllrb.com/img/jekyll-og.png)
 
 ***
 
