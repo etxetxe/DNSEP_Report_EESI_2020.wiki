@@ -76,13 +76,13 @@ Toute les commandes UNIX sont disponibles dès le départ, pour plus d'informati
 
 Il est maintenant temps de se familiariser avec l'interface en ligne de commande : 
 
-`PS C:\Users\'SESSION'>` : `PS` désigne ici **Powershell** tandis que `C:\Users\'SESSION'` désigne le niveau de profondeur de la racine du système _ici au niveau session d'utilisateur avec_ `'SESSION'` _comme nom de session_ et `>` indique qu'une commande est prête à être tapée.
+`'NOM_DE_SESSION'@'NOM_ORDI' ~ %` : `'NOM_DE_SESSION'@'NOM_ORDI'` désigne ici votre session suivi du nom de votre ordinateur tandis que `~` désigne le niveau de profondeur de la racine du système _ici au niveau session d'utilisateur avec_ `'NOM_DE_SESSION'` _comme nom de session_ et `%` indique qu'une commande est prête à être tapée.
 
-* Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `C:\Users\'SESSION'`.
+* Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `/Users/'NOM_DE_SESSION'`.
 
 * Entrer `ls` vous indiquera l'ensemble des fichiers et dossiers de votre racine système.
 
-* `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `PS C:\Users\'SESSION'\Desktop>` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
+* `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `NOM_DE_SESSION'@'NOM_ORDI' Desktop %` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
 
 ***
 
