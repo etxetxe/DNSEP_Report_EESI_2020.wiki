@@ -88,7 +88,7 @@ Il est maintenant temps de se familiariser avec l'interface en ligne de commande
 
 * `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `PS C:\Users\'SESSION'\Desktop>` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
 
-Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode administrateur**_, recherchez le programme dans la barre de recherche comme précédemment décrit - _voir au-dessus_ - et clic-droit sur l'icône correspondante pour sélectionner `Exécuter en mode administrateur`, la racine du système s'affichera sur `C:\WINDOWS\System32`
+Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode administrateur**_, recherchez le programme dans la barre de recherche comme précédemment décrit - _voir au-dessus_ - et clic-droit sur l'icône correspondante pour sélectionner `Exécuter en mode administrateur`, la racine du système s'affichera sur `C:\WINDOWS\System32`.
 
 ***
 
@@ -112,7 +112,7 @@ Un paquet est une archive - _fichier compressé_ - comprenant les fichiers infor
 
 ***
 
-> C'est en effet au niveau de la racine `C:\WINDOWS\System32` où vont se placer les fichiers d'exécution des programme qui seront référencés dans la base de donnée, il est donc important que leurs chemins d'accès soient correctement établis dès l'installation, d'où le choix d'un gestionnaire de paquet à la place d'un [assistant d'installation](https://fr.wikipedia.org/wiki/Assistant_(logiciel))
+> C'est en effet au niveau de la racine `C:\WINDOWS\System32` où vont se placer les fichiers d'exécution des programme qui seront référencés dans la base de donnée, il est donc important que leurs chemins d'accès soient correctement établis dès l'installation, d'où le choix d'un gestionnaire de paquet à la place d'un [assistant d'installation](https://fr.wikipedia.org/wiki/Assistant_(logiciel)).
 
 ***
 
@@ -124,7 +124,7 @@ Un paquet est une archive - _fichier compressé_ - comprenant les fichiers infor
 
 1. Tout d'abord, assurez-vous que vous utilisez un _[administrative shell](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)_ - vous pouvez également installer en tant que non-administrateur, consultez [Non-Administrative Installation](https://chocolatey.org/docs/installation#non-administrative-install).
 
-2. Installer avec powershell.exe
+2. Installer avec `powershell.exe`.
 
 >**REMARQUE:** veuillez inspecter https://chocolatey.org/install.ps1 avant d'exécuter l'un de ces scripts pour garantir la sécurité. Nous savons déjà que c'est sûr, mais vous devez vérifier la sécurité et le contenu de _**tout**_ script d'Internet avec lequel vous n'êtes pas familier. Tous ces scripts téléchargent un script PowerShell distant et l'exécutent sur votre ordinateur. Nous prenons la sécurité très au sérieux.  [Learn more about our security protocols](https://chocolatey.org/security).
 
@@ -134,11 +134,11 @@ Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas r
 
 3. Exécutez maintenant la commande suivante:
 
-* `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+* `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`.
 
 ***
 
-> Nous avons affaire ici à un script spécifique au terminal **Powershell**, cas particulier qui ne sera pas commenté pour ne pas complexifier l'affaire puisque les prochaines action feront spécifiquement appel à des interpréteurs de commande de type [Shell Unix](https://fr.wikipedia.org/wiki/Shell_Unix)
+> Nous avons affaire ici à un script spécifique au terminal **Powershell**, cas particulier qui ne sera pas commenté pour ne pas complexifier l'affaire puisque les prochaines action feront spécifiquement appel à des interpréteurs de commande de type [Shell Unix](https://fr.wikipedia.org/wiki/Shell_Unix).
 
 ***
 
@@ -170,7 +170,7 @@ Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la li
 
 Passons à l'installation des éléments qui constitueront l'environnement de développement du futur projet.
 
-Selon votre profil, vous pouvez également faire ces opérations via _**PowerShell**_, les instructions suivantes vous étant données pour les deux situations
+Selon votre profil, vous pouvez également faire ces opérations via _**PowerShell**_, les instructions suivantes vous étant données pour les deux situations.
 
 Ouvrez le gestionnaire graphique _**Chocolatey GUI**_ puis cliquez sur `chocolatey` afin de consulter la base de donnée des dépôts via la barre de recherche en haut à gauche.
 
@@ -235,8 +235,8 @@ Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement 
 
 Pour installer _**Git**_, exécutez les commande suivantes à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
 
-* `choco install git`
-* `choco install git.install`
+* `choco install git`.
+* `choco install git.install`.
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Git! Tapez `git version` avec l'_**Invité de Commande**_, ou consultez [Documentation](https://git-scm.com/doc) pour les instructions d'utilisation.
 
@@ -256,11 +256,11 @@ Avant toute chose, il convient de décrire brièvement le [flux de travail](http
 
 * l'objectif est de pouvoir mettre à jour régulièrement le site par l'ajout de nouveaux articles, leurs rédactions doivent se faire de manière claire et simple avec des redirections de liens pour le vocabulaire et les chapitre pour pouvoir les modifier à la volé.
 
-* Le mémoire fait appel à des fonctionnalités dynamique en JavaScript pour rechercher un mot dans un moteur de recherche ou convertir du HTML en PDF
+* Le mémoire fait appel à des fonctionnalités dynamique en JavaScript pour rechercher un mot dans un moteur de recherche ou convertir du HTML en PDF.
 
 La solution a été d'utiliser un [générateur de site statique](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) qui convertis des fichiers [Markdown](https://fr.wikipedia.org/wiki/Markdown) en [HTML](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language) tout en intégrant des appels de fonctions dynamique en [front-end](https://fr.wikipedia.org/wiki/Frontal_(serveur)) sans avoir besoin d'utiliser une base de donnée en [back-end](https://fr.wikipedia.org/wiki/Backend).
 
-Écrit en [Ruby](https://fr.wikipedia.org/wiki/Ruby), [Jekyll](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) est un logiciel qui permet de générer les fichiers de conversions, d'appel et de dépendance nécessaire pour modifier le site à la volée une fois uploadé. Ce type de [pipeline](https://fr.wikipedia.org/wiki/Tube_(informatique)) porte le nom de [Jamtsack](https://jamstatic.fr/2019/02/07/c-est-quoi-la-jamstack/).
+Écrit en [Ruby](https://fr.wikipedia.org/wiki/Ruby), [Jekyll](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) est un logiciel qui permet de générer les fichiers de conversions, d'appel et de dépendance nécessaire pour modifier le site à la volée une fois uploadé. Ce type de [pipeline](https://fr.wikipedia.org/wiki/Tube_(informatique)) porte le nom de [Jamstack](https://jamstatic.fr/2019/02/07/c-est-quoi-la-jamstack/).
 
 ***
 
@@ -276,7 +276,7 @@ _**RubyInstaller**_ est un programme d'installation autonome basé sur Windows q
 
 1. Téléchargez et installez une version de _**Ruby+Devkit**_ à partir de [RubyInstaller Downloads](https://rubyinstaller.org/downloads/). Utilisez les options par défaut pour l'installation.
 
-2. Exécutez `ridk install` durant la dernière étape de l'assistant d'installation. Ceci est nécessaire pour installer des gemmes avec des extensions natives. Vous pouvez trouver des informations supplémentaires à ce sujet dans la [RubyInstaller Documentation](https://github.com/oneclick/rubyinstaller2#using-the-installer-on-a-target-system)
+2. Exécutez `ridk install` durant la dernière étape de l'assistant d'installation. Ceci est nécessaire pour installer des gemmes avec des extensions natives. Vous pouvez trouver des informations supplémentaires à ce sujet dans la [RubyInstaller Documentation](https://github.com/oneclick/rubyinstaller2#using-the-installer-on-a-target-system).
 
 ***
 
@@ -284,9 +284,9 @@ _**RubyInstaller**_ est un programme d'installation autonome basé sur Windows q
 
 ***
 
-3. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement `PATH` deviennent effectives. Installez Jekyll et Bundler en utilisant `gem install jekyll bundler`
+3. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement `PATH` deviennent effectives. Installez Jekyll et Bundler en utilisant `gem install jekyll bundler`.
 
-4. Vérifiez si Jekyll a été correctement installé: `jekyll -v`
+4. Vérifiez si Jekyll a été correctement installé: `jekyll -v`.
 
 Voilà, vous êtes prêt à utiliser Jekyll!
 
@@ -309,22 +309,27 @@ Par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'
 
 ***
 
-On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers
+On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers : 
 
 ***
 
-1. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status` puis `bundle exec jekyll serve`
+1. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status`.
 
 ***
 
-> Cette commande permet de se déplacer sur le répertoire `Documents` puis d'utiliser la fonction `clone` de git pour récupérer une copie du dépôt de fichiers à l'adresse indiqué pour l'installer au niveau du répertoire actuel `Documents` puis de créer une nouvelle instance appellé `Start` avant d'avant d'afficher un `status` ou un rapport du dépôt en enregistré en local.
+> Cette commande permet de se déplacer sur le répertoire `Documents` puis d'utiliser la fonction `clone` de git pour récupérer une copie du dépôt de fichiers à l'adresse indiqué pour l'installer au niveau du répertoire actuel `Documents` puis de créer une nouvelle instance appellé `Start` avant d'avant d'afficher un `status` ou un rapport du dépôt enregistré en local.
 
+***
+
+2. Exécutez maintenant `bundle exec jekyll serve`.
+
+***
 > La commande suivante permet d'exécuter sur un port réseau local - _à l'adresse `localhost:4000` - un déploiement du site généré.
 
 ***
 
-2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
+3. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`.
 
-3. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
+4. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
 
 Vous êtes maintenant prêt à développer sur votre nouveau projet ! Exécutez `atom .` pour débuter sur l'éditeur de code _**Atom**_.
