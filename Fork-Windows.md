@@ -244,6 +244,8 @@ Pour ouvrir le programme **Git Bash**, appuyez sur le bouton Démarrer de votre 
 
 ***
 
+Avant toute chose, il convient de décrire brièvement le [flux de travail](https://fr.wikipedia.org/wiki/Workflow) sur le projet de notre site : 
+
 #### [d. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#sommaire-)
 
 ***
