@@ -254,6 +254,8 @@ Avant toute chose, il convient de décrire brièvement le [flux de travail](http
 
 * Le mémoire fait appel à des fonctionnalités dynamique en JavaScript pour rechercher un mot dans un moteur de recherche ou convertir du HTML en PDF
 
+La solution a été d'utiliser un [générateur de site statique](https://fr.wikipedia.org/wiki/Jekyll_(logiciel)) qui convertie des fichiers [Markdown](https://fr.wikipedia.org/wiki/Markdown) en [HTML](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language)
+
 **JavaScript**
 
 Les fonctionnalités dynamiques sont gérées par JavaScript. Vous êtes libres d’utiliser la bibliothèque ou le framework que vous voulez.
