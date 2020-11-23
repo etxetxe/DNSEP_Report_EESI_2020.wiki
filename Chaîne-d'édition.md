@@ -16,7 +16,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ## Sommaire :
 ### [Avant toutes choses ...](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows#avant-toutes-choses--1)
-### [I. Anatomie du dépôt](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition/_edit#i-anatomie-du-d%C3%A9p%C3%B4t-1)
+### [I. Anatomie du dépôt](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#i-anatomie-du-d%C3%A9p%C3%B4t-1)
 
 ***
 
