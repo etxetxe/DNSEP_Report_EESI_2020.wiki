@@ -144,7 +144,7 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou
 
 ***
 
-> Le projet à forker est composé de nombreux fichiers reliés par un ensemble de dépendances qui en assurent la structure, la description des différents modules et leurs interactions seront décrit ultérieurement dans un autre wiki.
+> Le projet à forker est composé de nombreux fichiers reliés par un ensemble de dépendances qui en assurent la structure, la description des différents modules et leurs interactions sont décrits [ici](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d'%C3%A9dition).
 
 ***
 
