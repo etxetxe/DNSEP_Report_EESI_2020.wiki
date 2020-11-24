@@ -202,6 +202,9 @@ Ce greffon permet de remplacer les chaînes de caractère entre parenthèse `{{p
 ***
 
 #### [_sass](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+
+Ce dossier contient  les fichier de composition de feuille de style écrits en [SASS](https://fr.wikipedia.org/wiki/Sass_(langage))
+
 * [_code.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_code.scss)
 * [_layout.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_layout.scss)
 * [_mixins.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_mixins.scss)
