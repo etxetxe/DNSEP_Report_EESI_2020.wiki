@@ -93,7 +93,7 @@ Nous allons maintenant voir comment travailler sur le dépôt du mémoire, la pr
 
 Cela signifie que l'on va avant tout s'occuper d'éditer les fichiers qui vont nous permettre de rédiger le contenu de notre mémoire, les feuilles de styles qui gèrent l'aspect visuel, d'autre les dépendances, ...
 
-Chaque module, que l'on va décrire en premier lieu, est assigné à une ou plusieurs suites de tâches, description, ... il est donc essentiel de savoir à quoi ces derniers servent ; puisqu'il participent à créer un chaîne de conception et d'édition qui feront l'objet d'une description en [deuxième]() et [troisième]() partie.
+Chaque module, que l'on va décrire en premier lieu, est assigné à une ou plusieurs suites de tâches, description, ... il est donc essentiel de savoir à quoi ces derniers servent ; puisqu'il participent à créer un chaîne de conception et d'édition qui feront l'objet d'une description en [deuxième](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#ii-cha%C3%AEne-d%C3%A9dition-web-1) et [troisième](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#iii-cha%C3%AEne-d%C3%A9dition-papier-1) partie.
 
 ***
 
