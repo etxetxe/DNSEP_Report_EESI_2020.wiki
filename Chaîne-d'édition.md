@@ -171,13 +171,17 @@ Ce fichier HTML correspond à une feuille de style attribuant la structure séma
 
 #### [_memoire](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 
-Ce dossier, qui est parmi les plus important de se dépôt, est dédié à la rédaction en lui-même du contenu de ce mémoire.
+Ce dossier, qui est parmi les plus important de se dépôt, est dédié à la rédaction en lui-même du contenu de ce mémoire. Le langage [Markdown](https://fr.wikipedia.org/wiki/Markdown) est utilisé car il permet de rédiger en HTML de manière simplifiée sans avoir à connaître l'ensemble des balises. 
 
 * ['Numéro-Chapitre'](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/_memoire)
 
   * [-'paragraphe'.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_memoire/0-remerciements/-merci.md)
 
+Ce fichier MarkDown contient la partie rédactionnelle des pages du site web.
+
   * ['paragraphe'.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_memoire/0-remerciements/merci.md)
+
+Ce fichier Markdown contient un appel de fonction en [YAML](https://fr.wikipedia.org/wiki/YAML) permettant d'organiser les liaisons entre les différentes pages du site web.
 
 ***
 
@@ -186,6 +190,9 @@ Ce dossier, qui est parmi les plus important de se dépôt, est dédié à la r�
 ***
 
 #### [_plugins](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+
+Ce greffon permet de remplacer les chaînes de caractère entre parenthèse `{{page.title}} entre autre mais permet d'intégrer les fonctions [Liquid](https://shopify.github.io/liquid/) au sein d'un générateur _**Jekyll**_.
+
 * [replace-regex.rb](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_plugins/replace-regex.rb)
 
 ***
@@ -198,9 +205,9 @@ Ce dossier, qui est parmi les plus important de se dépôt, est dédié à la r�
 * [_code.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_code.scss)
 * [_layout.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_layout.scss)
 * [_mixins.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_mixins.scss)
-* [-normalize.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_normalize.scss)
+* [_normalize.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_normalize.scss)
 * [_pygments.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_pygments.scss)
-* [tables.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_tables.scss)
+* [_tables.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_tables.scss)
 * [_typography.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_typography.scss)
 
 ***
