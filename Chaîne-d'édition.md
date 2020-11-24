@@ -104,6 +104,13 @@ Chaque module, que l'on va décrire en premier lieu, est assigné à une ou plus
 #### [_bibliographie](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [bibliographie.bib](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_bibliographie/bibliographie.bib)
 
+Ce fichier contient l'ensemble des références bibliographiques enregistrées au format [BibTex](https://fr.wikipedia.org/wiki/BibTeX) utilisées pour les citations dans les textes. Pour plus de commodités, il est possible d'utiliser un logiciel comme [Zotero](https://fr.wikipedia.org/wiki/Zotero) afin de générer votre bibliographie au fur et à mesure.
+
+Pour émettre une citation dans le texte rédactionnel, il faut insérer la formule : `{& cite 'nom_de_votre_réference' &}` derrière votre texte. Il est possible de modifier les informations de votre référence dans le fichier `.bib` référencé.
+
+L'affichage de la bibliographie se fait avec la formule : `{& bibliography --query @'type_article' &} dans un fichier consacré à la rédaction des pages d'articles.
+
+
 ***
 
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/bibliographie.png)
@@ -111,9 +118,20 @@ Chaque module, que l'on va décrire en premier lieu, est assigné à une ou plus
 ***
 
 #### [_includes](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+
+Ce dossier contient l'ossature des pages HTML générées par _**Jekyll**_ durant le processus de compilation final du site. 
+
 * [footer.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_includes/footer.html)
+
+Ce fichier HTML permet d'intégrer dans la génération de page web le code HTML correspondant aux informations que l'on trouve en bas de la page de votre site, une section correspond aux hyperliens de référence tandis l'autre est un script permettant de créer un menu vertical déroulant du site.
+
 * [head.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_includes/head.html)
+
+Ce fichier HTML correspond aux information qui seront lues en premier par votre navigateur, il correspond à la carte d'identité de votre site web et ce qui lui permet de pouvoir être référencé par les moteurs de recherche, dans le cas où le [SEO](https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_de_recherche) serait important dans la diffusion de votre projet.
+
 * [header.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_includes/header.html)
+
+Ce fichier HTML correspond à l'organisation du menu vertical déroulant constituant l'en-tête du site web car c'est à partir de ce dernier auquel on accède à l'ensemble des parties du site.
 
 ***
 
@@ -122,11 +140,28 @@ Chaque module, que l'on va décrire en premier lieu, est assigné à une ou plus
 ***
 
 #### [_layouts](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+
+Ce dossier contient les feuilles sémantiques contenant les fichiers **_includes** précédents et organisant un ensemble de patrons destinées à être utilisés spécifiquement selon le type de page web que l'on veut faire. 
+
 * [cover.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/cover.html)
+
+Ce fichier HTML correspond à une feuille de style attribuant la structure sémantique de la page de couverture du site web.
+
 * [default.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/default.html)
+
+Ce fichier HTML correspond à une feuille de style attribuant la structure sémantique des pages rédactionnelles du site web. 
+
 * [defaultn.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/defaultn.html)
+
+Ce fichier HTML correspond à une feuille de style attribuant la structure sémantique des pages rédactionnelles du site web. A noter que cette variation supprime la numérotation des paragraphes.
+
 * [microtypo.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/microtypo.html)
+
+Une redirection d'appel de fonction d'un composant de fichier [Gemfile](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile) permettant d'intégrer les ponctuations française.
+
 * [print.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/print.html)
+
+Ce fichier HTML correspond à une feuille de style attribuant la structure sémantique de la page [_print-to-html_](http://strabic.fr/Workshop-PrePostPrint) dont le processus sera décrit en détail dans la [partie 3](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#iii-cha%C3%AEne-d%C3%A9dition-papier-1)
 
 ***
 
@@ -135,6 +170,9 @@ Chaque module, que l'on va décrire en premier lieu, est assigné à une ou plus
 ***
 
 #### [_memoire](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+
+Ce dossier, qui est parmi les plus important de se dépôt, est dédié à la rédaction en lui-même du contenu de ce mémoire.
+
 * ['Numéro-Chapitre'](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/_memoire)
 
   * [-'paragraphe'.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_memoire/0-remerciements/-merci.md)
