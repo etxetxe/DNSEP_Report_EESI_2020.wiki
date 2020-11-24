@@ -63,7 +63,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 * [search.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/search.js)
 #### [telechargements](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#telechargements-1)
 * [telechargement](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/telechargement)
-#### [Autres]()
+#### [Autres](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition/_edit#autres-1)
 * [_config.yml](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_config.yml)
 * [.gitignore](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/.gitignore)
 * [404.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/404.md)
@@ -194,6 +194,10 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
+#### [Autres](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+
+***
+
 * [_config.yml](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_config.yml)
 
 
@@ -205,8 +209,6 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 * [.gitignore](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/.gitignore)
 
-***
-
 * [404.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/404.md)
 
 ***
@@ -217,35 +219,19 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 * [Gemfile](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile)
 
-***
-
 * [Gemfile.lock](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile.lock)
-
-***
 
 * [impression.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/impression.md)
 
-***
-
 * [index.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/index.md)
-
-***
 
 * [LICENSE](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/LICENSE)
 
-***
-
 * [README.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/README.md)
-
-***
 
 * [recherche.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/recherche.html)
 
-***
-
 * [robot.txt](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/robots.txt)
-
-***
 
 * [search.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/search.html)
 
