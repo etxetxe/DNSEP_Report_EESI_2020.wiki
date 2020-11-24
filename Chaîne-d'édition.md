@@ -21,7 +21,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ### [I. Anatomie du dépôt](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#i-anatomie-du-d%C3%A9p%C3%B4t-1)
 #### [_bibliographie](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#_bibliographie-1)
-* [bibliographie.bib](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_bibliographie/bibliographie.bib)
+* [bibliographie.bib](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#bibliographie.bib-1)
 #### [_includes](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#_includes-1)
 * [footer.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_includes/footer.html)
 * [head.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_includes/head.html)
@@ -108,6 +108,11 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 ***
 
 #### [_layouts](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [cover.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/cover.html)
+* [default.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/default.html)
+* [defaultn.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/defaultn.html)
+* [microtypo.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/microtypo.html)
+* [print.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_layouts/print.html)
 
 ***
 
@@ -116,6 +121,11 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 ***
 
 #### [_memoire](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* ['Numéro-Chapitre'](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/_memoire)
+
+  * [-'paragraphe'.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_memoire/0-remerciements/-merci.md)
+
+  * ['paragraphe'.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_memoire/0-remerciements/merci.md)
 
 ***
 
@@ -124,6 +134,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 ***
 
 #### [_plugins](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [replace-regex.rb](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_plugins/replace-regex.rb)
 
 ***
 
@@ -132,6 +143,13 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 ***
 
 #### [_sass](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [_code.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_code.scss)
+* [_layout.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_layout.scss)
+* [_mixins.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_mixins.scss)
+* [-normalize.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_normalize.scss)
+* [_pygments.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_pygments.scss)
+* [tables.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_tables.scss)
+* [_typography.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_typography.scss)
 
 ***
 
@@ -140,10 +158,13 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 ***
 
 #### [_wiki](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [screenshots](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/_wiki)
 
 ***
 
 #### [css](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [main.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/css/main.scss)
+* [print.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/css/print.scss)
 
 ***
 
@@ -152,22 +173,29 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 ***
 
 #### [fonts](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [font](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/fonts)
 
 ***
 
 #### [images](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/images)
 
 ***
 
 #### [scripts](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [lunr.min.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/lunr.min.js)
+* [orderedList.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/orderedList.)
+* [search.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/search.js)
 
 ***
 
 #### [telechargements](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [telechargement](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/telechargement)
 
 ***
 
-#### [_config.yml](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [_config.yml](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_config.yml)
+
 
 ***
 
@@ -175,11 +203,11 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
-#### [.gitignore](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [.gitignore](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/.gitignore)
 
 ***
 
-#### [404.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [404.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/404.md)
 
 ***
 
@@ -187,35 +215,39 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
-#### [Gemfile](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [Gemfile](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile)
 
 ***
 
-#### [Gemfile.lock](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [Gemfile.lock](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile.lock)
 
 ***
 
-#### [impression.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [impression.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/impression.md)
 
 ***
 
-#### [index.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [index.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/index.md)
 
 ***
 
-#### [LICENSE](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [LICENSE](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/LICENSE)
 
 ***
 
-#### [README.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [README.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/README.md)
 
 ***
 
-#### [recherche.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [recherche.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/recherche.html)
 
 ***
 
-#### [search.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
+* [robot.txt](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/robots.txt)
+
+***
+
+* [search.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/search.html)
 
 ***
 
