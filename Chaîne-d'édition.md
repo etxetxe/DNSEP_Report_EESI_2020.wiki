@@ -83,11 +83,15 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
->Bravo ! Si vous êtes sur cette page de wiki, c'est que vous avez réussi à faire une copie du dépôt en local, auquel cas je vous invite à vous diriger à la page consacrée à [Windows](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork_Windows), [OSX](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork_OSX) ou [Linux](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork_Linux).
+>Bravo ! Si vous êtes sur cette page de wiki, c'est que vous avez réussi à faire une copie du dépôt en local, auquel cas je vous invite à vous diriger à la page consacrée à [Windows](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows), [OSX](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX) ou [Linux](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux).
 
 ***
 
-Nous allons maintenant voir comment travailler sur le dépôt du mémoire, la première chose à savoir est que
+Nous allons maintenant voir comment travailler sur le dépôt du mémoire, la première chose à savoir est qu'un programme est un ensemble d'instruction reposant sur des chaînes de commandes comprenant entre autre des fonctions et des descriptions.
+
+Cela signifie que l'on va avant tout s'occuper d'éditer les fichiers qui vont nous permettre de rédiger le contenu de notre mémoire, les feuilles de styles qui gèrent l'aspect visuel, d'autre les dépendances, ...
+
+
 
 ***
 
