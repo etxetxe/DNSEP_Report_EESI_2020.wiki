@@ -1,5 +1,11 @@
 # Travailler depuis les sources : guide pas-à-pas
 
+***
+
+>Ce wiki constitue une manière d'illustrer ma démarche de conception, de création et d'apprentissage au sein des pratiques numériques, à travers des processus d'auto-apprentissage, de partage et de redirections, je ne prétend pas chercher à vulgariser ce que je fais car je n'ai pas le recul ni le niveau de compétence pour parvenir à une synthèse efficace, je cherche avant tout à [poser des briques à peu près correcte pour pouvoir faire en sorte que des points spécifiques puissent être discutés, reformulés et corrigés](http://www.aaronsw.com/weblog/whowriteswikipedia). 
+
+***
+
 Ce guide vous explique comment créer un fork de mon projet de mémoire afin de pouvoir étudier son fonctionnement, soumettre des modifications et proposer une version alternative de ce dernier.
 
 Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel)) désigne une bifurcation au sein d'un projet afin de lui donner une nouvelle direction, de nouvelles entités indépendantes et autonomes sont crées mais conservent des similitudes avec le projet-mère.
