@@ -24,7 +24,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
-## Requis :
+## Liste des outils :
 
 * [Windows Powershell](https://docs.microsoft.com/fr-fr/powershell)
 * [Chocolatey](https://chocolatey.org)
