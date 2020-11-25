@@ -1,5 +1,7 @@
 # Travailler depuis les sources : guide pas-à-pas
 
+Ce tutoriel constitue un des éléments de l'annexe de mon mémoire portant sur la [Bifurcation comme manière de singulariser des pratiques artistiques liées au numérique](https://bifurcation.etxetxe.fr/), l'objectif de ces différents wikis est d'expliciter ma démarche de travail afin que d'autres personnes puissent se mettre à ma place et proposer en retour des variations ou des améliorations sur celle-ci.
+
 ***
 
 >Ce wiki constitue une manière d'illustrer ma démarche de conception, de création et d'apprentissage au sein des pratiques numériques, à travers des processus d'auto-apprentissage, de partage et de redirections, je ne prétend pas chercher à vulgariser ce que je fais car je n'ai pas le recul ni le niveau de compétence pour parvenir à une synthèse efficace, je cherche avant tout à [poser des briques à peu près correcte pour pouvoir faire en sorte que des points spécifiques puissent être discutés, reformulés et corrigés](http://www.aaronsw.com/weblog/whowriteswikipedia). 
