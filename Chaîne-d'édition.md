@@ -199,7 +199,7 @@ Ce fichier Markdown contient un appel de fonction en [YAML](https://fr.wikipedia
 
 #### [_plugins](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 
-Ce greffon permet entre autre de remplacer les chaînes de caractère entre parenthèse `{{page.title}}` entre autre mais permet surtout d'intégrer les fonctions [Liquid](https://shopify.github.io/liquid/) au sein d'un générateur _**Jekyll**_.
+Ce greffon permet entre autre de remplacer les chaînes de caractère entre parenthèse `{{chaîne.de.caractère}}` entre autre mais permet surtout d'intégrer les fonctions [Liquid](https://shopify.github.io/liquid/) au sein d'un générateur _**Jekyll**_.
 
 * [replace-regex.rb](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_plugins/replace-regex.rb)
 
@@ -301,6 +301,8 @@ Ce script Javascript permet de gérer les appels de recherches et de réponses v
 #### [telechargements](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [telechargement](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/telechargement)
 
+Ce dossier contient le fichier PDF généré avec [PagedJS](https://www.pagedjs.org/), dont l'usage sera expliqué dans la [partie 3](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#iii-cha%C3%AEne-d%C3%A9dition-papier-1) du wiki.
+
 ***
 
 #### [Autres](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
@@ -309,6 +311,7 @@ Ce script Javascript permet de gérer les appels de recherches et de réponses v
 
 * [_config.yml](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_config.yml)
 
+Ceci est le fichier de configuration écrit en [YAML](https://fr.wikipedia.org/wiki/YAML) qui permet de faire appel aux fonctions [Liquid](https://shopify.github.io/liquid/) afin de remplacer les `{{chaîne.de.caractère}}` par les éléments présent dans ce fichier-ci.
 
 ***
 
@@ -318,7 +321,11 @@ Ce script Javascript permet de gérer les appels de recherches et de réponses v
 
 * [.gitignore](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/.gitignore)
 
-* [404.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/404.md)
+Ce fichier permet de ne pas ajouter dans le suivi de version de -**Git**_ certains dossiers ou fichiers et également de ne pas les inclure dans la génération du site avec _**Jekyll**_.
+
+* [404.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/404.md)*
+
+Ce fichier MarkDown permet de rédiger la page d'Erreur [404](https://fr.wikipedia.org/wiki/Erreur_HTTP_404) qui sera ajoutée durant la génération du site avec _**Jekyll**_.
 
 ***
 
