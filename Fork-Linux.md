@@ -20,7 +20,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ---
 
-## Requis :
+## Liste des outils :
 * _**Terminal**_ (celui que vous préférez)
 * [Git](https://git-scm.com)
 * [Ruby-lang](https://rubyinstaller.org)
