@@ -285,8 +285,16 @@ Ce dossier contient l'ensemble des images utilisées dans le mémoire et qui ne 
 
 #### [scripts](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [lunr.min.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/lunr.min.js)
+
+Ce script Javascript permet d'extraire une chaîne de caractère au sein des paragraphes et des en-têtes des fichiers HTML. Il s'agit d'un élément du greffon [jekyll-lunr-js-search](https://github.com/slashdotdash/jekyll-lunr-js-search)
+
 * [orderedList.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/orderedList.)
+
+Ce script Javascript permet d'utiliser [PagedJS](https://www.pagedjs.org/) et inclus également des routines de préprocesseur lors de l'affichage par le navigateur web 
+
 * [search.js](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/scripts/search.js)
+
+Ce script Javascript permet de gérer les appels de recherches et de réponses via le navigateur. Il s'agit d'un élément du greffon [jekyll-lunr-js-search](https://github.com/slashdotdash/jekyll-lunr-js-search)
 
 ***
 
