@@ -1,5 +1,7 @@
 # Travailler depuis les sources : guide pas-à-pas
 
+Ce tutoriel constitue un des éléments de l'annexe de mon mémoire portant sur la [Bifurcation comme manière de singulariser des pratiques artistiques liées au numérique](https://bifurcation.etxetxe.fr/), l'objectif de ces différents wikis est d'expliciter ma démarche de travail afin que d'autres personnes puissent se mettre à ma place et proposer en retour des variations ou des améliorations sur celle-ci.
+
 ***
 
 >Ce wiki constitue une manière d'illustrer ma démarche de conception, de création et d'apprentissage au sein des pratiques numériques, à travers des processus d'auto-apprentissage, de partage et de redirections, je ne prétend pas chercher à vulgariser ce que je fais car je n'ai pas le recul ni le niveau de compétence pour parvenir à une synthèse efficace, je cherche avant tout à [poser des briques à peu près correcte pour pouvoir faire en sorte que des points spécifiques puissent être discutés, reformulés et corrigés](http://www.aaronsw.com/weblog/whowriteswikipedia). 
@@ -221,12 +223,23 @@ Ce fichier SCSS permet de modifier le style visuel des feuilles de [style séman
 
 * [_mixins.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_mixins.scss)
 
-Ce fichier SCSS permet de modifier le style visuel
+Ce fichier SCSS permet de modifier le style visuel des appels de fonction [WebKit](https://fr.wikipedia.org/wiki/WebKit) présentes sur certains navigateurs.
 
 * [_normalize.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_normalize.scss)
+
+Ce fichier SCSS permet d'ajuster les appels de fonction [WebKit](https://fr.wikipedia.org/wiki/WebKit) sur les navigateurs et systèmes embarqués susnommés.
+
 * [_pygments.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_pygments.scss)
+
+Ce fichier SCSS permet de référencer l'ensemble des paramètres liés à la mise en couleur du texte.
+
 * [_tables.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_tables.scss)
+
+Ce fichier SCSS permet d'ajuster le style visuel de l'arrière plan de la page web.
+
 * [_typography.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_typography.scss)
+
+Ce fichier SCSS permet de référencer l'ensemble des paramètres liés à la typographie
 
 ***
 
@@ -237,11 +250,18 @@ Ce fichier SCSS permet de modifier le style visuel
 #### [_wiki](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [screenshots](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/_wiki)
 
+Ce dossier contient l'ensemble des images utilisées dans les wikis du projet et qui ne sont pas référencées sur le web.
+
 ***
 
 #### [css](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [main.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/css/main.scss)
+
+Ce fichier SCSS constitue la feuille de style utilisée sur la version web du mémoire et qui inclus l'ensemble des fichiers du dossier [**_sass**](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#_sass-1)
+
 * [print.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/css/print.scss)
+
+Ce fichier SCSS constitue la feuille de style utilisée sur la version PDF du mémoire, généré avec l'outil [PagedJS](https://www.pagedjs.org/) dont l'usage sera expliqué dans la [partie 3](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#iii-cha%C3%AEne-d%C3%A9dition-papier-1) du wiki.
 
 ***
 
@@ -252,10 +272,14 @@ Ce fichier SCSS permet de modifier le style visuel
 #### [fonts](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [font](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/fonts)
 
+Ce dossier contient l'ensemble des fontes et de leurs variations utilisées pour le mémoire au format [.woff](https://fr.wikipedia.org/wiki/Web_Open_Font_Format).
+
 ***
 
 #### [images](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 * [image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/tree/master/images)
+
+Ce dossier contient l'ensemble des images utilisées dans le mémoire et qui ne sont pas référencées sur le web.
 
 ***
 
