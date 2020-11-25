@@ -197,7 +197,7 @@ Ce fichier Markdown contient un appel de fonction en [YAML](https://fr.wikipedia
 
 #### [_plugins](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 
-Ce greffon permet de remplacer les chaînes de caractère entre parenthèse `{{page.title}} entre autre mais permet d'intégrer les fonctions [Liquid](https://shopify.github.io/liquid/) au sein d'un générateur _**Jekyll**_.
+Ce greffon permet entre autre de remplacer les chaînes de caractère entre parenthèse `{{page.title}}` entre autre mais permet surtout d'intégrer les fonctions [Liquid](https://shopify.github.io/liquid/) au sein d'un générateur _**Jekyll**_.
 
 * [replace-regex.rb](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_plugins/replace-regex.rb)
 
@@ -212,8 +212,17 @@ Ce greffon permet de remplacer les chaînes de caractère entre parenthèse `{{p
 Ce dossier contient  les fichier de composition de feuille de style écrits en [SASS](https://fr.wikipedia.org/wiki/Sass_(langage))
 
 * [_code.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_code.scss)
+
+Ce fichier SCSS permet de modifier le style visuel des inserts de code `exemple_de_code` sur les pages du site web.
+
 * [_layout.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_layout.scss)
+
+Ce fichier SCSS permet de modifier le style visuel des feuilles de [style sémantique](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#_includes-1) sur les pages du site web.
+
 * [_mixins.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_mixins.scss)
+
+Ce fichier SCSS permet de modifier le style visuel
+
 * [_normalize.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_normalize.scss)
 * [_pygments.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_pygments.scss)
 * [_tables.scss](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_sass/_tables.scss)
