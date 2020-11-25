@@ -24,7 +24,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ---
 
-## Requis :
+## Liste des outils :
 * [Terminal pour Mac](https://support.apple.com/fr-fr/guide/terminal/welcome/mac)
 * [Homebrew](https://brew.sh/index_fr)
 * [Git](https://git-scm.com)
