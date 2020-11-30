@@ -387,6 +387,18 @@ Ce fichier permet de créer une page de navigation pour faire défiler des reche
 
 ***
 
+Pour comprendre les raisons de mettre en place une chaîne d'édition pour le web, il est important de savoir que la grande difficultés de publier un carnet de recherche en ligne est lié à différents facteurs, qu'ils soient humains, technique ou lié au contenu : 
+
+* La personne derrière un travail de recherche en ligne doit s'assurer qu'elle est capable de comprendre et de se mettre à la place de l'ensemble des corps intermédiaires de l'écriture jusqu'à la publication de son travail en passant par la réception des retours de spécialistes pour appuyer ou contredire certains points nécessaires.
+
+* La personne intéressé doit également se former aux bases du Web, que ce soient les langages de programmation comme les solutions d'hébergement entre autre, ou trouver une personne capable, moyennant rémunération, de réaliser de A à Z la création et la maintenance d'un site web. Tout dépend du degré d'investissement que le chercheur est prêt à mettre, s'il désire tout créer seul _ex nihilo_, sous-traiter à un collaborateur ou collaboratrice ou bien utiliser un [système de gestion de contenu](https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_gestion_de_contenu) prêt à l'emploi.
+
+* Enfin, et c'est le cœur-même du travail de recherche, s'assurer que ce que l'on énonce puisse être validé par des arguments, des expériences ou en tout cas des preuves vérifiables et accessibles via des sources sûres. Par conséquent, le contenu doit pouvoir être révisé par de multiples corrections au fur et à mesure.
+
+La grande force de la recherche universitaire  
+
+***
+
 ### [III. Chaîne d'édition Papier](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 
 ***
