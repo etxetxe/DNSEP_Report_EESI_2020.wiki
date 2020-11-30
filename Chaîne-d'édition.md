@@ -1,24 +1,26 @@
 # Travailler depuis les sources : guide pas-à-pas
 
-Ce tutoriel constitue un des éléments de l'annexe de mon mémoire portant sur la [Bifurcation comme manière de singulariser des pratiques artistiques liées au numérique](https://bifurcation.etxetxe.fr/), l'objectif de ces différents wikis est d'expliciter ma démarche de travail afin que d'autres personnes puissent se mettre à ma place et proposer en retour des variations ou des améliorations sur celle-ci.
+Ce wiki constitue une manière d'illustrer ma démarche de conception, de création et d'apprentissage au sein des pratiques numériques, à travers des processus d'auto-apprentissage, de partage et de redirections.
+
+Ainsi, ce guide vous explique comment crée un fork de mon projet de mémoire afin de pouvoir étudier son fonctionnement, soumettre des modifications et proposer une version alternative de ce dernier.
+
+Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel)) désigne une bifurcation au sein d'un projet afin de lui donner une nouvelle direction, de nouvelles entités indépendantes et autonomes sont créées mais conservent des similitudes avec le projet-mère.
 
 ***
 
->Ce wiki constitue une manière d'illustrer ma démarche de conception, de création et d'apprentissage au sein des pratiques numériques, à travers des processus d'auto-apprentissage, de partage et de redirections, je ne prétend pas chercher à vulgariser ce que je fais car je n'ai pas le recul ni le niveau de compétence pour parvenir à une synthèse efficace, je cherche avant tout à [poser des briques à peu près correcte pour pouvoir faire en sorte que des points spécifiques puissent être discutés, reformulés et corrigés](http://www.aaronsw.com/weblog/whowriteswikipedia). 
+> AVERTISSEMENT : Le tutoriel qui suit est amené à utiliser un jargon informatique qui n'est pas directement référencé dans le lexique de mon [mémoire](https://www.bifurcation.etxetxe.fr/7-annexes/lexique/).
 
 ***
 
-Ce guide vous explique comment créer un fork de mon projet de mémoire afin de pouvoir étudier son fonctionnement, soumettre des modifications et proposer une version alternative de ce dernier.
+La raison est que je souhaite m'adresser ici aux néophytes, dans le vocabulaire le plus accessible possible, en explicitant chaque étape nécessaire à l'exécution des opérations décrites plus bas, soit par une mise au point soit par une redirection vers une ressource annexe.
 
-Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel)) désigne une bifurcation au sein d'un projet afin de lui donner une nouvelle direction, de nouvelles entités indépendantes et autonomes sont crées mais conservent des similitudes avec le projet-mère.
+Je ne prétends pas réaliser un tutoriel de vulgarisation informatique, je n'aurais ni le recul ni le niveau de compétence nécessaire pour parvenir à une parfaite synthèse.
 
-***
-
-> Le tutoriel qui suit est amené à utiliser un jargon informatique qui n'est pas directement référencé dans le lexique de mon mémoire, je souhaite m'adresser ici aux néophytes dans le vocabulaire le plus accessible possible afin que les opérations décrites plus bas puissent être exécutés en explicitant chaque étape, soit par une mise au point ou soit par une redirection vers une ressource annexe.
+Je cherche avant tout à poser des briques à peu près correcte pour pouvoir faire en sorte que des points spécifiques puissent être discutés, reformulés et corrigés.
 
 ***
 
-> Les images présentés dans cette page de tutoriel correspondent à des captures de la version du dépôt lors de la création de cette page de wiki et peut-être sujette à quelques variations. Néanmoins, les grandes abordées resteront quoi qu'il en soit pertinentes.
+> Les images présentées dans cette page de tutoriel sont uniquement à but illustratif et, pour des raisons de multiplicités de versions et type de système, ne sont pas représentatifs de l'aspect visuel final de votre projet et dépendances.
 
 ***
 
@@ -93,7 +95,7 @@ Emprunté au monde de la piraterie, un [fork](https://fr.wikipedia.org/wiki/Fork
 
 ***
 
->Bravo ! Si vous êtes sur cette page de wiki, c'est que vous avez réussi à faire une copie du dépôt en local, auquel cas je vous invite à vous diriger à la page consacrée à [Windows](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Windows), [OSX](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-OSX) ou [Linux](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux).
+>Bravo ! Si vous êtes sur cette page de wiki, c'est que vous avez réussi à faire une copie du dépôt en local, auquel cas je vous invite à vous diriger à la page consacrée à [Windows](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/1.-Fork-Windows), [OSX](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/2.-Fork-OSX) ou [Linux](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/3.-Fork-Linux).
 
 ***
 
