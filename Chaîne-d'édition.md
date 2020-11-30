@@ -118,7 +118,7 @@ Ce fichier contient l'ensemble des références bibliographiques enregistrées a
 
 Pour émettre une citation dans le texte rédactionnel, il faut insérer la formule : `{& cite 'nom_de_votre_réference' &}` derrière votre texte. Il est possible de modifier les informations de votre référence dans le fichier `.bib` référencé.
 
-L'affichage de la bibliographie se fait avec la formule : `{& bibliography --query @'type_article' &} dans un fichier consacré à la rédaction des pages d'articles.
+L'affichage de la bibliographie se fait avec la formule : `{& bibliography --query @'type_article' &}` dans un fichier consacré à la rédaction des pages d'articles.
 
 
 ***
