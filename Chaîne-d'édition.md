@@ -337,21 +337,45 @@ Ce fichier MarkDown permet de rédiger la page d'Erreur [404](https://fr.wikiped
 
 * [Gemfile](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile)
 
+Ce fichier Ruby contient l'ensemble des sources de greffons Ruby appelé _**gem**_ qui permettent de générer notre serveur Ruby et entre autre utiliser _**Jekyll**_.
+
 * [Gemfile.lock](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/Gemfile.lock)
+
+Ce fichier Ruby contient l'ensemble des extensions des sources de greffons Ruby appelé _**gem**_ qui permettent de générer notre serveur Ruby et entre autre utiliser _**Jekyll**_.
 
 * [impression.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/impression.md)
 
+Ce fichier MarkDown permet de rédiger impression.html qui sera ajoutée durant la génération du site avec _**Jekyll**_ et qui utiise la feuille sémantique **print.html** dans [_includes](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#_includes-1)
+
 * [index.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/index.md)
+
+Ce fichier MarkDown permet de rédiger index.html qui sera ajoutée durant la génération du site avec _**Jekyll**_ et qui utiise la feuille sémantique **cover.html** dans [_includes](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#_includes-1)
 
 * [LICENSE](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/LICENSE)
 
+Ce fichier texte est une reproduction de la licence en vigueur sur le projet.
+
+Pour les contenus du site, licence CC BY-NC-SA : [Creative Commons Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
 * [README.md](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/README.md)
+
+Ce fichier MarkDown contient les informations importantes concernant le dépôt en général et la démarche de conception qui y est recherchée.
 
 * [recherche.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/recherche.html)
 
+Ce fichier permet de créer une page de navigation pour entrer et exécuter une recherche.
+
 * [robot.txt](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/robots.txt)
 
+***
+
+> Négligeable mais peut-être permet-il de filtrer le référencement ?
+
+***
+
 * [search.html](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/search.html)
+
+Ce fichier permet de créer une page de navigation pour faire défiler des recherche.
 
 ***
 
