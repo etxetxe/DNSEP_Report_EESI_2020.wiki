@@ -395,7 +395,9 @@ Pour comprendre les raisons de mettre en place une chaîne d'édition pour le we
 
 * Enfin, et c'est le cœur-même du travail de recherche, s'assurer que ce que l'on énonce puisse être validé par des arguments, des expériences ou en tout cas des preuves vérifiables et accessibles via des sources sûres. Par conséquent, le contenu doit pouvoir être révisé par de multiples corrections au fur et à mesure.
 
-La grande force de la recherche universitaire  
+Le cycle d'un travail de recherche s'accorde cependant moins facilement avec des manières de faire itératives ainsi que par des récits personnels, pourtant il faut noter que l'expérience subjective, bien qu'elle ne soit pas une finalité en tant que sujet dans la recherche, est aussi un élément important, qui permet entre autre de défricher les voies dans lesquelles ont ne s'est pas encore égaré durant une errance.
+
+
 
 ***
 
