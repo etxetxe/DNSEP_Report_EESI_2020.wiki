@@ -399,12 +399,14 @@ Le cycle d'un travail de recherche s'accorde cependant moins facilement avec des
 
 Dans le cas de mon projet de mémoire, j'ai choisi de m'appuyer sur un environnement de travail utilisé par [quelqu'un d'autre](https://gitlab.com/antoinentl/systeme-modulaire-de-publication) à la place d'un CMS de type [Wordpress](https://wordpress.org/) car il était nécessaire pour moi d'échapper au complexe de la [boîte noire](https://fr.wikipedia.org/wiki/Boîte_noire_(système)) qui est [mentionné dans ma recherche]() et également parce que le partage et la transmission d'une expérience sont des éléments important pour le développement de toute pratique numérique.
 
-Un [générateur de site statique]()
+Un [générateur de site statique](https://github.com/vpoulailleau/site_statique) va permettre de convertir un ensemble de fichier en page HTML statique que l'on va pouvoir uploader sans avoir besoin d'utiliser une base de donnée pour générer des fichiers à la volé. On peut définir différents type de fichiers de travail sur lesquelles on va pouvoir intervenir : 
 
 * Le balisage rédactionnel concerne le travail d'écriture du contenu, ce que le lecteur doit lire avant tout.
 * Le balisage sémantique concerne la structuration et la relation du contenu avec les différentes typologies d'information possible
 * Le balisage stylistique concerne la mise en forme du contenu afin de différencier et signifier les différentes informations.
 * Le balisage applicatif concerne la couche dynamique d'exécution des scripts.
+
+
 
 ***
 
