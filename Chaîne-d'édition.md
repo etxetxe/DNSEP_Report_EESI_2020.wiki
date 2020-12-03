@@ -406,7 +406,17 @@ Un [générateur de site statique](https://github.com/vpoulailleau/site_statique
 * Le balisage stylistique concerne la mise en forme du contenu afin de différencier et signifier les différentes informations.
 * Le balisage applicatif concerne la couche dynamique d'exécution des scripts.
 
+Avant de mettre en ligne votre projet web, il est important de vous poser les questions concernant vos souhaits, les moyens ou les compétences techniques que vous avez : 
 
+* Un serveur web autogéré de type [Apache](apache.org) ou [NGINX](https://www.nginx.com/) n'est pas vraiment recommandé si vous n'êtes pas rompu à la création et à la gestion de serveurs persistant mais nous n'aurez pas besoin de louer du stockage chez un hébergeur.
+
+* Vous pouvez également réserver à l'année un nom de domaine ou [DNS](https://fr.wikipedia.org/wiki/Domain_Name_System) qui redirige l'adresse IP de votre serveur vers un domaine plus précis pour qu'il puisse être référencé par les moteurs de recherche. Vous pouvez comparer les offres présentes chez des hébergeurs comme [OVH](https://www.ovh.com/fr/domaines/) ou [Infomaniak](https://www.infomaniak.com/fr/domaines).
+
+* Vous pouvez également utiliser un [CDN](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_diffusion_de_contenu) pour afficher les pages web présentes dans vos dépôts. De base gratuite, il est également possible d'avoir des propositions forfaitaires pour un stockage illimité et un streaming de contenu vidéo par exemple. Vous pouvez comparer les offres présentes chez des hébergeurs comme [GitHub Pages](https://pages.github.com/) ou [Netlify](https://www.netlify.com/).
+
+La dernière solution correspond à un équilibre entre le coût financier (l'hébergement est gratuit dans notre cas) et la simplicité d'utilisation, car une fois le projet en ligne, toutes modifications dans le dépôt met automatiquement le site à jour.
+
+Mais avant d'en arriver là, il faut [héberger notre projet](https://gist.github.com/br1o/2761593) 
 
 ***
 
