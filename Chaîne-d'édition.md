@@ -427,11 +427,27 @@ Mais avant d'en arriver là, il faut héberger notre projet en créant un dépô
 8. `$ git push origin 'nom_de_la_branche'` pour envoyer les fichiers du dépôt local vers le dépôt distant.
 9. `$ git pull origin 'nom_de_la_branche'` pour récupérer en local les modifications effectuées sur le dépôt distant.
 
+***
+
+> Il est parfois intéressant d'utiliser des exemples visuelles pour comprendre comment marche un système, ici [_**Git**_ expliqué avec des chats](https://girliemac.com/blog/2017/12/26/git-purr/) 
+
+***
+
 Après avoir créé un dépôt et commencé à travailler dessus, il est temps de mettre de site en ligne : la méthode va se concentrer sur le CDN [Netlify](https://app.netlify.com/), choisissez le dépôt de forge dans lequel vous travailler puis identifier vous pour le synchroniser avec le CDN.
 
-![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/_wiki/netlify.png)
-
 Choisissez le dépôt ou se trouve le site à faire héberger pour ensuite accéder au menu de configuration du projet à déployer.
+
+***
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/netlify.png)
+
+***
+
+> Vous pouvez également utiliser un nom de domaine personnalisé en récupérant les adresses de serveur dans les paramètres DNS de votre site hébergé et en remplaçant sur votre gestionnaire de DNS de votre hébergeur les adresses de serveur par celles personnalisées afin de faire une redirection de DNS
+
+***
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/dns.jpg)
 
 ***
 
