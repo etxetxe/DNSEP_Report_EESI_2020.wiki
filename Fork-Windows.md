@@ -102,14 +102,45 @@ Testez le nouveau système multiplateforme PowerShell https://aka.ms/pscore6
 
 PS C:\Users\'SESSION'>
 ```
+```bash
+#'pwd' indique le chemin du niveau de racine actuel
 
-* Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `C:\Users\'SESSION'`.
+PS C:\Users\'SESSION'>pwd
+```
+```bash
+Path
+----
+C:\Users\msi
+```
+```bash
+#'ls' indique l'ensemble des fichiers et dossiers la votre racine actuelle.
 
-* Entrer `ls` vous indiquera l'ensemble des fichiers et dossiers de votre racine système.
+PS C:\Users\'SESSION'>ls
+```
+```bash
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+d-r---       05/12/2020     11:31                Desktop
+```
+```bash
+#'cd' permet de se déplacer à travers les dossiers de la racine
 
-* `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `PS C:\Users\'SESSION'\Desktop>` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
+PS C:\Users\'SESSION'>cd Desktop
+```
+```bash
+PS C:\Users\'SESSION'\Desktop>
+```
+```bash
+PS C:\Users\'SESSION'\Desktop>cd ..
+```
+```bash
+PS C:\Users\'SESSION'>
+```
 
-Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode administrateur**_, recherchez le programme dans la barre de recherche comme précédemment décrit - _voir au-dessus_ - et clic-droit sur l'icône correspondante pour sélectionner `Exécuter en mode administrateur`, la racine du système s'affichera sur `C:\WINDOWS\System32`.
+Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode administrateur**_, recherchez le programme dans la barre de recherche comme précédemment décrit - _voir au-dessus_ - et clic-droit sur l'icône correspondante pour sélectionner `Exécuter en mode administrateur`, la racine du système s'affichera sur : 
+```bash
+PS C:\WINDOWS\System32>
+```
 
 ***
 
