@@ -88,9 +88,20 @@ Pour ouvrir le programme, appuyez sur le bouton Démarrer de votre clavier puis 
 
 ***
 
-Il est maintenant temps de se familiariser avec l'interface en ligne de commande : 
+Il est maintenant temps de se familiariser avec l'interface en ligne de commande :
 
-* `PS C:\Users\'SESSION'>` : `PS` désigne ici **Powershell** tandis que `C:\Users\'SESSION'` désigne le niveau de profondeur de la racine du système _ici au niveau session d'utilisateur avec_ `'SESSION'` _comme nom de session_ et `>` indique qu'une commande est prête à être tapée.
+```bash
+#|PS| désigne ici Powershell
+#|C:\Users\'SESSION'| désigne le niveau de profondeur de la racine du système avec |'SESSION'| comme nom de session
+#|>| indique qu'une commande est prête à être tapée.
+
+Windows PowerShell
+Copyright (C) Microsoft Corporation. Tous droits réservés.
+
+Testez le nouveau système multiplateforme PowerShell https://aka.ms/pscore6
+
+PS C:\Users\'SESSION'>
+```
 
 * Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `C:\Users\'SESSION'`.
 
