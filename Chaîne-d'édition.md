@@ -454,3 +454,9 @@ Choisissez le dépôt ou se trouve le site à faire héberger pour ensuite accé
 ### [III. Chaîne d'édition Papier](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Cha%C3%AEne-d%27%C3%A9dition#sommaire-)
 
 ***
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/pagedjsA.png)
+
+***
+
+![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/pagedjsB.png)
