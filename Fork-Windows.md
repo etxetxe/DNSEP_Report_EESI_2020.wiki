@@ -62,7 +62,7 @@ Je cherche avant tout à poser des briques à peu près correcte pour pouvoir fa
 
 ***
 
-[[embed url=https://www.youtube.com/watch?v=dxIPcbmo1_U]]
+![image](https://19yw4b240vb03ws8qm25h366-wpengine.netdna-ssl.com/wp-content/uploads/This-is-a-Unix-system-I-know-this.png)
 
 ***
 
