@@ -91,9 +91,9 @@ Pour ouvrir le programme, appuyez sur le bouton Démarrer de votre clavier puis 
 Il est maintenant temps de se familiariser avec l'interface en ligne de commande :
 
 ```bash
-#|PS| désigne ici Powershell
-#|C:\Users\'SESSION'| désigne le niveau de profondeur de la racine du système avec |'SESSION'| comme nom de session
-#|>| indique qu'une commande est prête à être tapée.
+# |PS| désigne ici Powershell
+# |C:\Users\'SESSION'| désigne le niveau de profondeur de la racine du système avec |'SESSION'| comme nom de session
+# |>| indique qu'une commande est prête à être tapée.
 
 Windows PowerShell
 Copyright (C) Microsoft Corporation. Tous droits réservés.
@@ -103,7 +103,7 @@ Testez le nouveau système multiplateforme PowerShell https://aka.ms/pscore6
 PS C:\Users\'SESSION'>
 ```
 ```bash
-#'pwd' indique le chemin du niveau de racine actuel
+# 'pwd' indique le chemin du niveau de racine actuel
 
 PS C:\Users\'SESSION'>pwd
 ```
@@ -113,7 +113,7 @@ Path
 C:\Users\msi
 ```
 ```bash
-#'ls' indique l'ensemble des fichiers et dossiers la votre racine actuelle.
+# 'ls' indique l'ensemble des fichiers et dossiers la votre racine actuelle.
 
 PS C:\Users\'SESSION'>ls
 ```
@@ -123,7 +123,7 @@ Mode                LastWriteTime         Length Name
 d-r---       05/12/2020     11:31                Desktop
 ```
 ```bash
-#'cd' permet de se déplacer à travers les dossiers de la racine
+# 'cd' permet de se déplacer à travers les dossiers de la racine
 
 PS C:\Users\'SESSION'>cd Desktop
 ```
@@ -136,9 +136,9 @@ PS C:\Users\'SESSION'\Desktop>cd ..
 ```bash
 PS C:\Users\'SESSION'>
 ```
-
-Pour la suite, il sera nécessaire d'utiliser le **Powershell** en _**mode administrateur**_, recherchez le programme dans la barre de recherche comme précédemment décrit - _voir au-dessus_ - et clic-droit sur l'icône correspondante pour sélectionner `Exécuter en mode administrateur`, la racine du système s'affichera sur : 
 ```bash
+# Pour la suite, il sera nécessaire d'utiliser le Powershell en mode administrateur, recherchez le programme dans la barre de recherche comme précédemment décrit voir et clic-droit sur l'icône correspondante pour sélectionner 'Exécuter en mode administrateur'
+
 PS C:\WINDOWS\System32>
 ```
 
@@ -180,21 +180,21 @@ Un paquet est une archive - _fichier compressé_ - comprenant les fichiers infor
 
 2. Installer avec `powershell.exe`.
 
->**REMARQUE:** veuillez inspecter https://chocolatey.org/install.ps1 avant d'exécuter l'un de ces scripts pour garantir la sécurité. Nous savons déjà que c'est sûr, mais vous devez vérifier la sécurité et le contenu de _**tout**_ script d'Internet avec lequel vous n'êtes pas familier. Tous ces scripts téléchargent un script PowerShell distant et l'exécutent sur votre ordinateur. Nous prenons la sécurité très au sérieux.  [Learn more about our security protocols](https://chocolatey.org/security).
+>**REMARQUE:** veuillez inspecter https://chocolatey.org/install.ps1 avant d'exécuter l'un de ces scripts pour garantir la sécurité. Nous savons déjà que c'est sûr, mais vous devez vérifier la sécurité et le contenu de _**tout**_ script d'Internet avec lequel vous n'êtes pas familier. Tous ces scripts téléchargent un script PowerShell distant et l'exécutent sur votre ordinateur. Nous prenons la sécurité très au sérieux.  [Learn more about our security protocols](https://chocolatey.org/security). 
 
-Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas restreint. Nous vous suggérons d'utiliser `Bypass` pour contourner la politique pour installer les choses ou `AllSigned` pour un peu plus de sécurité.
+```bash
+# Avec PowerShell, vous devez vous assurer que 'Get-ExecutionPolicy' n'est pas restreint. Nous vous suggérons d'utiliser 'Bypass -Scope Process' pour contourner la politique pour installer les choses ou 'AllSigned' pour un peu plus de sécurité
 
-* Exécutez `Get-ExecutionPolicy`. s'il retourne `Restricted`, exécutez `Set-ExecutionPolicy AllSigned` ou `Set-ExecutionPolicy Bypass -Scope Process`.
+PS C:\Users\'SESSION'>Set-ExecutionPolicy AllSigned
+```
 
 3. Exécutez maintenant la commande suivante:
 
-* `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`.
+```bash
+# Nous avons affaire ici à un script spécifique au terminal Powershell, cas particulier qui ne sera pas commenté pour ne pas complexifier l'affaire puisque les prochaines action feront spécifiquement appel à des interpréteurs de commande de type [Shell Unix](https://fr.wikipedia.org/wiki/Shell_Unix).
 
-***
-
-> Nous avons affaire ici à un script spécifique au terminal **Powershell**, cas particulier qui ne sera pas commenté pour ne pas complexifier l'affaire puisque les prochaines action feront spécifiquement appel à des interpréteurs de commande de type [Shell Unix](https://fr.wikipedia.org/wiki/Shell_Unix).
-
-***
+PS C:\Users\'SESSION'>Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
 
 4. Attendez quelques secondes que la commande se termine.
 
@@ -208,11 +208,17 @@ Avec PowerShell, vous devez vous assurer que **Get-ExecutionPolicy** n'est pas r
 
 Il est possible d'utiliser une interface graphique pour faciliter l'interaction avec les différents éléments du gestionnaire de paquet, néanmoins, cela n'enlève pas la nécessité de connaître les opérations en ligne de commande.
 
+***
+
 ![image](https://github.com/etxetxe/DNSEP_Report_EESI_2020/blob/master/_wiki/screenshots/choco_mainscreen.png)
 
-Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la ligne de commande ou de PowerShell:
+***
 
-* `choco install chocolateygui`
+```bash
+# Pour installer Chocolatey GUI, exécutez la commande suivante à partir de la ligne de commande ou de PowerShell
+
+C:\Users\'SESSION'>choco install chocolateygui
+```
 
 ***
 
@@ -248,7 +254,11 @@ Doté de nombreuses aides à la lecture et à l'écriture, le logiciel est égal
 
 Pour installer _**Atom**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
 
-* `choco install atom`
+```bash
+# Pour installer Atom, exécutez la commande suivante à partir de l'Invité de Commande ou du PowerShell
+
+C:\Users\'SESSION'>choco install atom
+```
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` ou `atom -v` avec l'_**Invité de Commande**_, ou consultez [Flight-Manual](https://flight-manual.atom.io/) pour les instructions d'utilisation.
 
@@ -266,7 +276,11 @@ Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez `atom` 
 
 Pour installer la bibliothèque _**MinGW-W64**_, exécutez la commande suivante à partir de l'_**Invité de Commande**_ ou _**PowerShell**_:
 
-* `choco install mingw`
+```bash
+# Pour installer la bibliothèque MinGW-W64, exécutez la commande suivante à partir de l'Invité de Commande ou PowerShell
+
+C:\Users\'SESSION'>choco install mingw
+```
 
 Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement installée en exécutant `gcc -v` ou `g++ -v` avec l'_**Invité de Commande**_, ou consultez [Documentation](http://mingw-w64.org/doku.php/documentation) pour les instructions d'utilisation.
 
@@ -289,8 +303,14 @@ Si vous ne voyez aucune erreur, vérifiez que la bibliothèque est correctement 
 
 Pour installer _**Git**_, exécutez les commande suivantes à partir de l'_**Invité de Commande**_ ou du _**PowerShell**_:
 
-* `choco install git`.
-* `choco install git.install`.
+```bash
+# Pour installer Git, exécutez les commande suivantes à partir de l'Invité de Commande ou du PowerShell
+
+C:\Users\'SESSION'>choco install git
+```
+```bash
+C:\Users\'SESSION'>choco install git.install
+```
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Git! Tapez `git version` avec l'_**Invité de Commande**_, ou consultez [Documentation](https://git-scm.com/doc) pour les instructions d'utilisation.
 
