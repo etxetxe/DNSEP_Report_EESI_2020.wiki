@@ -296,9 +296,7 @@ cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git 
 
 bundle exec jekyll serve
 
-# Ouvrez votre navigateur favoris et entrez l'url : 'localhost:4000'. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork ! 
+# Ouvrez votre navigateur favoris et entrez l'url : 'localhost:4000'. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
 ```
-
-Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
 
 Vous êtes maintenant prêt à développer sur votre nouveau projet ! Exécutez `atom .` pour débuter sur l'éditeur de code _**Atom**_.
