@@ -418,14 +418,47 @@ La dernière solution correspond à un équilibre entre le coût financier (l'h�
 
 Mais avant d'en arriver là, il faut héberger notre projet en créant un dépôt sur des sites de forges comme [GitLab](https://gitlab.com/users/sign_in), [GitHub](https://github.com/login) ou [Bitbucket](https://bitbucket.org/). Il faudra ensuite lier le dépôt local du dossier de travail vers le dépôt distant en ajoutant un URL de connexion puis exécuter les commandes suivantes à l'aide du terminal _**Git Bash**_:
 
-1. `$ git init` pour initialiser le dépôt local
-2. `$ git remote add origin git@'adresse_du_dépôt':'utilisateur_du_dépôt'/'nom_du_dépôt'.git` pour ajouter l'URL de connexion, vous serez amené à taper le mot de passe de votre identifiant de dépôt de forge pour synchroniser une fois pour toute votre dépôt local avec celui distant.
-3. `$ git add .` pour ajouter toutes les modifications locales.
-4. `$ git commit -m "modification"` pour créer un nouveau commit du projet dans la base de donnée du répertoire `**HEAD**` du dossier `**.git**` c'est à dire une sauvegarde des modifications effectuées sur les fichiers à un instant T.
-5. `$ git branch "'nom'"`et `$ git switch "'nom'"` pour créer une nouvelle branche et y bifurquer afin de travailler sur des voies parallèles.
-7. `$ git status` pour vérifier l'état du dépôt local.
-8. `$ git push origin 'nom_de_la_branche'` pour envoyer les fichiers du dépôt local vers le dépôt distant.
-9. `$ git pull origin 'nom_de_la_branche'` pour récupérer en local les modifications effectuées sur le dépôt distant.
+```bash
+# pour initialiser le dépôt local
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 (master)
+$ git init
+
+# pour ajouter l'URL de connexion, vous serez amené à taper le mot de passe de votre identifiant de dépôt de forge pour synchroniser une fois pour toute votre dépôt local avec celui distant.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 (master)
+$ git remote add origin git@'adresse_du_dépôt':'utilisateur_du_dépôt'/'nom_du_dépôt'.git
+
+# pour ajouter toutes les modifications locales.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 (master)
+$ git add .
+
+# pour créer un nouveau commit du projet dans la base de donnée du répertoire HEAD du dossier .git c'est à dire une sauvegarde des modifications effectuées sur les fichiers à un instant T.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 (master)
+$ git commit -m "modification"
+
+# pour créer une nouvelle branche et y bifurquer afin de travailler sur des voies parallèles.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 (master)
+$ git branch "'nom'" && git switch "'branch'"
+
+# pour vérifier l'état du dépôt local.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 ('nom')
+$ git status
+
+# pour envoyer les fichiers du dépôt local vers le dépôt distant.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 ('nom')
+$ git push origin 'nom_de_la_branche'
+
+# pour récupérer en local les modifications effectuées sur le dépôt distant.
+
+'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020 ('nom')
+$ git pull origin 'nom_de_la_branche'
+```
 
 ***
 
