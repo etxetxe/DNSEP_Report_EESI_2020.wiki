@@ -375,7 +375,7 @@ Exécutons _**Git Bash**_ pour pouvoir commencer à utiliser les commandes _UNIX
 Pour ouvrir le programme, appuyez sur le bouton Démarrer de votre clavier puis entrez la recherche correspondante.
 
 ```bash
-# Par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
+# Par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. 
 
 'SESSION'@'NOM_ORDI' MINGW64 ~
 $
@@ -390,7 +390,7 @@ $ cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.gi
 'SESSION'@'NOM_ORDI' MINGW64 ~/Documents/DNSEP_Report_EESI_2020
 $ bundle exec jekyll serve
 
-# commande suivante permet d'exécuter sur un port réseau local à l'adresse 'localhost:4000' un déploiement du site généré.
+# La commande suivante permet d'exécuter sur un port réseau local à l'adresse 'localhost:4000' un déploiement du site généré.
 ```
 
 Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
