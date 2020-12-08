@@ -86,13 +86,31 @@ Toute les commandes UNIX sont disponibles dès le départ, pour plus d'informati
 
 Il est maintenant temps de se familiariser avec l'interface en ligne de commande : 
 
-`'NOM_DE_SESSION'@'NOM_ORDI' ~ %` : `'NOM_DE_SESSION'@'NOM_ORDI'` désigne ici votre session suivi du nom de votre ordinateur tandis que `~` désigne le niveau de profondeur de la racine du système _ici au niveau session d'utilisateur avec_ `'NOM_DE_SESSION'` _comme nom de session_ et `%` indique qu'une commande est prête à être tapée.
+```sh
+# 'NOM_DE_SESSION'@'NOM_ORDI' désigne ici votre session suivi du nom de votre ordinateur.
+# '~' désigne le niveau de profondeur de la racine du système ici au niveau session d'utilisateur avec 'NOM_DE_SESSION' comme nom de session
+# '%' indique qu'une commande est prête à être tapée.
 
-* Pour commencer, la commande `pwd` vous indiquera le chemin de votre niveau de racine actuel, _ici_ `/Users/'NOM_DE_SESSION'`.
+Last login: 'Day' 'Month' 'Y34r' 'H0urs':'M1nutes':'S3conds' on ttys'00*'
+'NOM_DE_SESSION'@'NOM_ORDI' ~ %
 
-* Entrer `ls` vous indiquera l'ensemble des fichiers et dossiers de votre racine système.
+# Pour commencer, la commande 'pwd' vous indiquera le chemin de votre niveau de racine actuel
 
-* `cd` permet de se déplacer à travers les dossiers de la racine, pour descendre sur le Bureau, _ou_ `Desktop`, exécutez `cd Desktop`, vous obtiendrez `NOM_DE_SESSION'@'NOM_ORDI' Desktop %` en retour de commande, pour remonter à la racine des dossiers, exécutez `cd ..`. 
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % pwd
+/Users/'NOM_DE_SESSION'
+
+# Entrer 'ls' vous indiquera l'ensemble des fichiers et dossiers de votre racine système
+
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % ls
+Desktops
+
+# 'cd' permet de se déplacer à travers les dossiers de la racine
+
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % cd Desktops
+'NOM_DE_SESSION'@'NOM_ORDI' Desktop %
+'NOM_DE_SESSION'@'NOM_ORDI' Desktop % cd ..
+'NOM_DE_SESSION'@'NOM_ORDI' ~ %
+```
 
 ***
 
@@ -114,9 +132,14 @@ Un paquet est une archive - _fichier compressé_ - comprenant les fichiers infor
 
 Pour installer le gestionnaire de paquet _**Brew**_ : 
 
-1. Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme.
+Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligth**_ (raccourcis `cmd + espace`) et tapez le nom du programme.
 
-2. Exécutez `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"` puis entrez le mot de passe d'administrateur de votre système (en général votre mot de passe de session) pour installer les paquets.
+```sh
+# Exécutez la commande puis entrez le mot de passe d'administrateur de votre système (en général votre mot de passe de session) pour installer les paquets.
+
+Last login: 'Day' 'Month' 'Y34r' 'H0urs':'M1nutes':'S3conds' on ttys'00*'
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+```
 
 ***
 
@@ -148,7 +171,10 @@ Doté de nombreuses aides à la lecture et à l'écriture, le logiciel est égal
 
 Pour installer Atom, exécutez la commande suivante à partir du _**Terminal pour Mac**_ :
 
-* `brew cask install atom`
+```sh
+
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % brew cask install atom
+```
 
 Si vous ne voyez aucune erreur, vous êtes prêt à utiliser Atom! Tapez atom ou `atom -v` avec le _**Terminal pour Mac**_, ou consultez Flight-Manual pour les instructions d'utilisation.
 
@@ -182,11 +208,15 @@ Par défaut, le langage Ruby est installé sur les systèmes OSX, cependant il e
 
 L'outil RVM est un outil entièrement dédié à la gestion des versions du langage Ruby sur votre ordinateur. Il s'agit en effet de l'acronyme de Ruby Version Manager. 
 
-1. Pour installer RVM, ouvrez votre terminal et exécutez la commande suivante :
+```sh
+# Pour installer RVM, ouvrez votre terminal et exécutez la commande suivante :
 
-* `curl -sSL https://get.rvm.io | bash -s stable`
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % curl -sSL https://get.rvm.io | bash -s stable
 
-2. Vous devrez ensuite redémarrer le terminal. La commande `rvm` sera alors disponible. La commande `rvm list known` va lister les différentes versions de Ruby. Lisez le résultat pour déterminer la version la plus récente et utilisez la commande `rvm install` suivi du numéro de version pour lancer l'installation : 
+# Vous devrez ensuite redémarrer le terminal. La commande 'rvm' sera alors disponible
+
+
+La commande `rvm list known` va lister les différentes versions de Ruby. Lisez le résultat pour déterminer la version la plus récente et utilisez la commande `rvm install` suivi du numéro de version pour lancer l'installation : 
 
 * `rvm install ruby-2.6.1`
 
