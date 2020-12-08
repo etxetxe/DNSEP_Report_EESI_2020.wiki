@@ -78,56 +78,89 @@ Il est plus simple d'installer Git sur Linux en utilisant le gestionnaire de pac
 
 Pour la dernière version stable de votre version de Debian / Ubuntu :
 
-* `apt-get install git`
+```sh
+apt-get install git
+```
 
 Pour Ubuntu, ce PPA fournit la dernière version stable en amont de Git
 
-* `add-apt-repository ppa:git-core/ppa`,`apt update`,`apt install git`
+```sh
+add-apt-repository ppa:git-core/ppa
+apt update
+apt install git
+```
 
 **Fedora**
 
-* `yum install git` (jusqu'à Fedora 21)
-* `dnf install git` (Fedora 22 et versions ultérieures)
+```sh
+# jusqu'à Fedora 21
+
+yum install git
+
+# Fedora 22 et versions ultérieures
+
+dnf install git
+```
 
 **Gentoo**
 
-* `emerge --ask --verbose dev-vcs/git`
+```sh
+emerge --ask --verbose dev-vcs/git
+```
 
 **Arch Linux**
 
-* `pacman -S git`
+```sh
+pacman -S git
+```
 
 **openSUSE**
 
-* `zypper install git`
+```sh
+zypper install git
+```
 
 **Mageia**
 
-* `urpmi git`
+```sh
+urpmi git
+```
 
 **Nix / NixOS**
 
-* `nix-env -i git`
+```sh
+nix-env -i git
+```
 
 **FreeBSD**
 
-* `pkg install git`
+```sh
+pkg install git
+```
 
 **Solaris 9/10/11 ( OpenCSW )**
 
-* `pkgutil -i git`
+```sh
+pkgutil -i git
+```
 
 **Solaris 11 Express**
 
-* `pkg install developer/versioning/git`
+```sh
+pkg install developer/versioning/git
+```
 
 **OpenBSD**
 
-* `pkg_add git`
+```sh
+pkg_add git
+```
 
 **Alpin**
 
-* `apk add git`
+```sh
+apk add git
+```
 
 **Red Hat Enterprise Linux, Oracle Linux, CentOS, Scientific Linux, et al.**
 
@@ -135,7 +168,9 @@ RHEL et ses dérivés livrent généralement des versions plus anciennes de git.
 
 **Slitaz**
 
-* `tazpkg get-install git`
+```sh
+tazpkg get-install git
+```
 
 ##### [Installation de Atom](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
@@ -146,50 +181,70 @@ Vous pouvez installer Atom sur Linux à l'aide du gestionnaire de packages de vo
 Pour installer Atom sur Debian, Ubuntu ou des distributions associées, ajoutez notre
 référentiel de paquets officiel à votre système en exécutant les commandes suivantes:
 
-* `wget -qO - https://packagecloud.io/AtomEditor/atom/gpgkey | sudo apt-key add -` 
-* `sudo sh -c 'echo "deb [arch = amd64] https://packagecloud.io/AtomEditor/atom/any/ any main"> /etc/apt/sources.list.d/atom. list '`
-* `sudo apt-get update`
+```sh
+wget -qO - https://packagecloud.io/AtomEditor/atom/gpgkey | sudo apt-key add - 
+sudo sh -c 'echo "deb [arch = amd64] https://packagecloud.io/AtomEditor/atom/any/ any main"> /etc/apt/sources.list.d/atom. list '
+sudo apt-get update`
 
-Vous pouvez maintenant installer Atom en utilisant `apt-get`(ou `apt` sur Ubuntu):
+# Vous pouvez maintenant installer Atom
  
-* `sudo apt-get install atom` 
+sudo apt-get install atom
+``` 
 
 Vous pouvez également télécharger le package Atom .deb et l'installer directement:
+
+```sh
+sudo dpkg -i atom-amd64.deb
  
-* `sudo dpkg -i atom-amd64.deb`
- 
-* `sudo apt-get -f install` (Installer les dépendances d'Atom s'il leur manque)
+# Installer les dépendances d'Atom s'il leur manque
+
+sudo apt-get -f install
+```
 
 **Red Hat et CentOS (YUM) ou Fedora (DNF)**
 
 Pour installer Atom sur CentOS, Oracle Linux, Red Hat Enterprise Linux, Scientific Linux, Fedora ou des distributions associées qui utilisent les gestionnaires de packages YUM ou DNF, ajoutez notre référentiel de packages officiel à votre système en exécutant les commandes suivantes:
 
-* `sudo rpm --import https://packagecloud.io/AtomEditor/atom/gpgkey`
-* `sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/ el / 7 / \ $ basearch \ nenabled = 1 \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/yum.repos.d/atom.repo '`
+```sh
+sudo rpm --import https://packagecloud.io/AtomEditor/atom/gpgkey
+sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/ el / 7 / \ $ basearch \ nenabled = 1 \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/yum.repos.d/atom.repo '
+```
 
-Vous pouvez maintenant installer Atom en utilisant `dnf`(ou `yum` selon votre distribution):
+# Vous pouvez maintenant installer Atom
 
-* `sudo dnf install atom`
+sudo dnf install atom
+```
 
 Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
  
-* `sudo yum install -y atom.x86_64.rpm` (Sur les distributions basées sur YUM) 
-* `sudo dnf install -y atom.x86_64.rpm` (Sur les distributions basées sur DNF)
+```sh
+# Sur les distributions basées sur YUM
+
+sudo yum install -y atom.x86_64.rpm
+
+# Sur les distributions basées sur DNF
+
+sudo dnf install -y atom.x86_64.rpm
+```
 
 **SUSE (zypp)**
 
 Pour installer Atom sur openSUSE ou d'autres distributions qui utilisent le gestionnaire de packages Zypp, ajoutez notre référentiel de packages officiel à votre système en exécutant les commandes suivantes:
 
-* `sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/el/7/ \ $ basearch \ nenabled = 1 \ ntype = rpm-md \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/zypp/repos.d/atom.repo '`
-* `sudo zypper --gpg-auto-import-keys refresh`
+```sh
+sudo sh -c 'echo -e "[Atom] \ nname = Atom Editor \ nbaseurl = https: //packagecloud.io/AtomEditor/atom/el/7/ \ $ basearch \ nenabled = 1 \ ntype = rpm-md \ ngpgcheck = 0 \ nrepo_gpgcheck = 1 \ ngpgkey = https: //packagecloud.io/AtomEditor/atom/gpgkey "> /etc/zypp/repos.d/atom.repo '
+sudo zypper --gpg-auto-import-keys refresh
 
-Vous pouvez maintenant installer Atom en utilisant `zypper`:
+# Vous pouvez maintenant installer Atom
 
-* `sudo zypper install atom` 
+sudo zypper install atom
+``` 
 
 Vous pouvez également télécharger le package Atom .rpm et l'installer directement:
 
-* `sudo zypper in -y atom.x86_64.rpm`
+```sh
+sudo zypper in -y atom.x86_64.rpm
+```
 
 #### [b. Dépendances JamStatic](https://github.com/etxetxe/DNSEP_Report_EESI_2020/wiki/Fork-Linux#sommaire-)
 
@@ -197,21 +252,27 @@ Par défaut, le langage Ruby est installé sur les systèmes OSX, cependant il e
 
 L'outil RVM est un outil entièrement dédié à la gestion des versions du langage Ruby sur votre ordinateur. Il s'agit en effet de l'acronyme de Ruby Version Manager. 
 
-1. Pour installer RVM, ouvrez votre terminal et exécutez la commande suivante :
+```sh
+# Pour installer RVM, ouvrez votre terminal et exécutez la commande suivante :
 
-* `curl -sSL https://get.rvm.io | bash -s stable`
+curl -sSL https://get.rvm.io | bash -s stable
 
-2. Vous devrez ensuite redémarrer le terminal. La commande `rvm` sera alors disponible. La commande `rvm list known` va lister les différentes versions de Ruby. Lisez le résultat pour déterminer la version la plus récente et utilisez la commande `rvm install` suivi du numéro de version pour lancer l'installation : 
+# Vous devrez ensuite redémarrer le terminal. La commande 'rvm' sera alors disponible. La commande 'rvm list known' va lister les différentes versions de Ruby. Lisez le résultat pour déterminer la version la plus récente et utilisez la commande 'rvm install' suivi du numéro de version pour lancer l'installation : 
 
-* `rvm install ruby-2.6.1`
+rvm install ruby-2.6.1
 
-3. Vous pouvez vérifier que la dernière version de Ruby est bien prise en compte par votre système avec la commande `ruby -v`. Si jamais le numéro de version n'a pas changé, c'est que la plateforme Ruby n'a pas modifié le réglage qui indique la version à utiliser. Utilisez la commande suivante pour signaler à Ruby la nouvelle version :
+# Vous pouvez vérifier que la dernière version de Ruby est bien prise en compte par votre système avec la commande 'ruby -v'. Si jamais le numéro de version n'a pas changé, c'est que la plateforme Ruby n'a pas modifié le réglage qui indique la version à utiliser. Utilisez la commande suivante pour signaler à Ruby la nouvelle version :
 
-* `rvm use ruby-2.6.1 --default`
+rvm use ruby-2.6.1 --default
 
-4. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement PATH deviennent effectives. Installez Jekyll et Bundler en utilisant `gem install jekyll bundler`
+# Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement PATH deviennent effectives. Installez Jekyll et Bundler en utilisant 
 
-5. Vérifiez si Jekyll a été correctement installé: `jekyll -v`
+gem install jekyll bundler
+
+# Vérifiez si Jekyll a été correctement installé 
+
+jekyll -v
+```
 
 Voilà, vous êtes prêt à utiliser Jekyll!
 
@@ -228,12 +289,15 @@ Avant toute chose, il convient de rappeler que, malgré leurs affinités et la m
 
 Exécutons _**Git Bash**_, par défaut le terminal s'ouvre à la racine du disque sur lequel le système d'exploitation est installé. Pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf).
 
-On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers :
+```sh
+# On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire 'Documents' dans l'arborescence de fichiers
 
-1. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status` puis `bundle exec jekyll serve`
+cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status 
 
-2. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`
+bundle exec jekyll serve
 
-3. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
+# Ouvrez votre navigateur favoris et entrez l'url : 'localhost:4000'. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork ! 
+
+Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
 
 Vous êtes maintenant prêt à développer sur votre nouveau projet ! Exécutez `atom .` pour débuter sur l'éditeur de code _**Atom**_.
