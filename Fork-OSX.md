@@ -214,19 +214,24 @@ L'outil RVM est un outil entièrement dédié à la gestion des versions du lang
 'NOM_DE_SESSION'@'NOM_ORDI' ~ % curl -sSL https://get.rvm.io | bash -s stable
 
 # Vous devrez ensuite redémarrer le terminal. La commande 'rvm' sera alors disponible
+# a commande 'rvm list known' va lister les différentes versions de Ruby. Lisez le résultat pour déterminer la version la plus récente et utilisez la commande 'rvm install' suivi du numéro de version pour lancer l'installation.
 
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % rvm list know
+ruby-2.6.1
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % rvm install ruby-2.6.1
 
-La commande `rvm list known` va lister les différentes versions de Ruby. Lisez le résultat pour déterminer la version la plus récente et utilisez la commande `rvm install` suivi du numéro de version pour lancer l'installation : 
+# Vous pouvez vérifier que la dernière version de Ruby est bien prise en compte par votre système avec la commande 'ruby -v'. Si jamais le numéro de version n'a pas changé, c'est que la plateforme Ruby n'a pas modifié le réglage qui indique la version à utiliser. Utilisez la commande suivante pour signaler à Ruby la nouvelle version :
 
-* `rvm install ruby-2.6.1`
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % rvm use ruby-2.6.1 --default
 
-3. Vous pouvez vérifier que la dernière version de Ruby est bien prise en compte par votre système avec la commande `ruby -v`. Si jamais le numéro de version n'a pas changé, c'est que la plateforme Ruby n'a pas modifié le réglage qui indique la version à utiliser. Utilisez la commande suivante pour signaler à Ruby la nouvelle version :
+4. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement PATH deviennent effectives puis Installez Jekyll et Bundler.
 
-* `rvm use ruby-2.6.1 --default`
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % gem install jekyll bundler
 
-4. Ouvrez une nouvelle fenêtre d'invite de commande à partir du menu Démarrer, afin que les modifications apportées à la variable d'environnement PATH deviennent effectives. Installez Jekyll et Bundler en utilisant `gem install jekyll bundler`
+# Vérifiez si Jekyll a été correctement installé
 
-5. Vérifiez si Jekyll a été correctement installé: `jekyll -v`
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % jekyll -v
+```
 
 Voilà, vous êtes prêt à utiliser Jekyll!
 
@@ -245,31 +250,21 @@ Ouvrez le _**Terminal pour Mac**_ en utilisant la barre de recherche _**Spotligt
 
 Toute les commandes UNIX sont disponibles dès le départ, pour plus d'information concernant les [commandes de base](http://devernay.free.fr/cours/unix/unixref.pdf)
 
-1. Vérifiez si Git a été correctement installé: `git -v`
+```sh
+# Vérifiez si Git a été correctement installé.
 
-***
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % git -v
 
-On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire `Documents` dans l'arborescence de fichiers : 
+# On va supposer que l'on souhaite travailler à la racine du disque système au sein du répertoire 'Documents' dans l'arborescence de fichiers
+# Cette commande permet de se déplacer sur le répertoire 'Documents' puis d'utiliser la fonction 'clone' de git pour récupérer une copie du dépôt de fichiers à l'adresse indiqué pour l'installer au niveau du répertoire actuel 'Documents' puis de créer une nouvelle instance appelé 'Start' avant d'avant d'afficher un 'status' ou un rapport du dépôt enregistré en local.
 
-***
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status
 
-2. Exécutez la commande `cd Documents && git clone https://github.com/etxetxe/DNSEP_Report_EESI_2020.git && cd DNSEP_Report_EESI_2020 && git commit -m "Start" && git status`.
+# La commande suivante permet d'exécuter sur un port réseau local à l'adresse 'localhost:4000' un déploiement du site généré.
 
-***
+'NOM_DE_SESSION'@'NOM_ORDI' ~ % bundle exec jekyll serve
 
-> Cette commande permet de se déplacer sur le répertoire `Documents` puis d'utiliser la fonction `clone` de git pour récupérer une copie du dépôt de fichiers à l'adresse indiqué pour l'installer au niveau du répertoire actuel `Documents` puis de créer une nouvelle instance appelé `Start` avant d'avant d'afficher un `status` ou un rapport du dépôt enregistré en local.
-
-***
-
-3. Exécutez maintenant `bundle exec jekyll serve`.
-
-***
-> La commande suivante permet d'exécuter sur un port réseau local - _à l'adresse `localhost:4000` - un déploiement du site généré.
-
-***
-
-4. Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`.
-
-5. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
+# Ouvrez votre navigateur favoris et entrez l'url : `localhost:4000`. Si votre navigateur affiche fièrement le site, vous avez passé avec succès la phase de fork !
+```
 
 Vous êtes maintenant prêt à développer sur votre nouveau projet ! Exécutez `atom .` pour débuter sur l'éditeur de code _**Atom**_.
